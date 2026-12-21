@@ -1,25 +1,32 @@
 # Graph Report - fitupe  (2026-12-21)
 
 ## Corpus Check
-- 130 files · ~245,590 words
+- 418 files · ~244,759 words
 - Verdict: corpus is large enough that graph structure adds value.
+- Unclassified: 174 file(s) not represented in the graph (top: .erb 95, (none) 21, .TTF 21)
+- WARNING: 174 of 673 files seen (26%) have no supported extractor and are missing from this graph entirely. It may look complete while representing only part of the codebase.
 
 ## Summary
-- 3659 nodes · 4573 edges · 454 communities (199 shown, 255 thin omitted)
-- Extraction: 90% EXTRACTED · 10% INFERRED · 0% AMBIGUOUS · INFERRED: 467 edges (avg confidence: 0.85)
-- Token cost: 0 input · 0 output
+- 4281 nodes · 5294 edges · 585 communities (261 shown, 324 thin omitted)
+- Extraction: 94% EXTRACTED · 6% INFERRED · 0% AMBIGUOUS · INFERRED: 300 edges (avg confidence: 0.86)
+- Token cost: 163,946 input · 1,565,847 output
+
+## Graph Freshness
+- Built from commit: `7c623f65`
+- Run `git rev-parse HEAD` and compare to check if the graph is stale.
+- Run `graphify update .` after code changes (no API cost).
 
 ## Community Hubs (Navigation)
 - Statisticprints
-- Statistic Prints
+- Stimulus Controllers Manifest (index.js)
 - Statistics
 - Statistic With Integrations
-- Statistic Spi Prints
-- Statistics
-- Statistic Spi Prints
-- Statistics
-- Models
-- Policies
+- RSpec Rails Helper Config
+- Statistics::TotalMembersComparison
+- .percent
+- Legenda SPI destroy-action icon, red gradient
+- user FactoryBot factory
+- users.rb
 - Imports
 - Statistic Spi
 - Statistic Spi Prints
@@ -30,12 +37,11 @@
 - Statistics
 - Statistics
 - Controllers
-- Statistic With Integrations
+- ApplicationPolicy#admin?
 - Statistic Spi Prints
+- failure
 - Statistic Prints
-- Statistic Prints
-- Statistics
-- Statistic Spi Prints
+- ImportSpisController
 - Controllers
 - Statistic Prints
 - Statistic Spi
@@ -45,26 +51,25 @@
 - Statistics
 - Statistics
 - Statistic Spi
+- zoning-logo-edit.svg (edit action, orange)
+- format
 - Statistic Spi Prints
+- Statistic Prints
+- Controllers
+- Statistic With Integrations
 - Claude
-- Statistic Spi Prints
-- Statistic Prints
-- Controllers
-- Statistic With Integrations
-- Claude
 - Controllers
 - Statistic Prints
 - Statistic Prints
-- Integration Flcs
-- Integration Flcs
-- Integration Flcs
+- Devise Initializer Configuration
+- messages
+- ApplicationController
 - Statistic Spi Prints
 - Statistics
 - Statistic Prints
-- Controllers
-- Controllers
-- Statistic Spi Prints
-- Statistics
+- LegendSpiHelper
+- Zoning
+- Statistics::GenderBreakdown spec
 - Statistic With Integrations
 - Statistic Spi Prints
 - Policies
@@ -76,35 +81,34 @@
 - Statistic Spi
 - Statistic Spi Prints
 - Statistic Spi Prints
-- Statistic With Integrations
-- Statistic Spi Prints
-- Statistic Spi Prints
+- ImportSpis request spec
+- LegendsController
+- StatisticSpi::ZoningPeriodScope spec
 - Imports
 - Statistic Prints
 - Statistics
 - Statistic Spi
 - Controllers
 - Statistics
-- Policies
-- Statistic Prints
+- Integrazione Cassa Edile (FILLEA) — README
+- IntegrationFilleasController Guide
 - Statistics Controller
-- Readme
-- Statistics
+- Imports::SchemaSyncService Guide
 - Statistic Prints
 - Statistic Prints
 - Statistic Prints
 - Statistic Prints
-- Statistic Spi Prints
-- Statistic With Integrations
-- Statistic Spi Prints
+- route: resources :statistic_spi
+- Statistics::DelegationTypeBreakdown spec
+- IntegrationFlcs::ComparisonService Guide
 - Statistic Spi Prints
 - Controllers
-- Package
-- Statistic Spi Prints
-- Statistic
-- Imports
+- package.json
+- IntegrationFlcs request spec
+- Legends request spec
+- Imports::CsvImporterService Guide
 - Statistic Prints
-- Statistic Prints
+- StatisticPrints::LegendPage
 - Statistic Prints
 - Statistic Prints
 - Imports
@@ -116,12 +120,12 @@
 - Statistic Prints
 - Integration Filleas
 - Models
-- Statistic Spi
+- deploy.yml
 - Statistic
 - Statistic Spi Prints
-- Statistics
+- StatisticPrints::BarChart
 - Statistic Spi Prints
-- Statistic Prints
+- StatisticPrints::PieChart
 - Statistic Spi Prints
 - Statistic Spi Prints
 - Statistic Prints
@@ -130,23 +134,23 @@
 - Statistic Prints
 - Statistic Spi Prints
 - Statistics
-- Statistic Spi
+- workers
 - Statistics
 - Statistic Spi Prints
 - Statistic Prints
 - Statisticspiprints
 - Statistic Spi Prints
-- Statistic Spi Prints
-- Community 410
+- IntegrationFlcUploads request spec
+- index.js
 - Models
 - Statistic Prints
-- Statistics
+- StatisticSpiPrints::BarChart
 - Statistic Prints
+- misc
+- ImportSpi
 - Statistic Spi Prints
-- Policies
-- Statistic Spi Prints
-- Statistic Spi Prints
-- Statistic Spi Prints
+- statistic_spi/age_breakdown.rb
+- Statistics::CategoryBreakdown spec
 - Models
 - Claude
 - Imports
@@ -161,7 +165,7 @@
 - Statistic Prints
 - Statistic Prints
 - Claude
-- Import Spis
+- ApplicationHelper
 - Fitupe
 - Statistic Prints
 - Statistic Prints
@@ -171,15 +175,15 @@
 - Helpers
 - Statisticspiprints
 - Statistic Prints
-- Integration Filleas
-- Community 410
-- Policies
-- Controllers
-- Models
+- StatisticWithIntegrationsPrints README
+- Imports::CsvImporterService
+- StatisticSpiPrints::GroupedCategoryBarChart
+- form
+- statistic_spi/total_members_comparison.rb
 - Statistic Prints
 - Statistic Spi Prints
 - Models
-- Statistic Spi
+- CodeGuide guide: Statistics::EmploymentStatusBreakdown
 - Statistic Spi Prints
 - Statistic Spi Prints
 - Controllers
@@ -189,48 +193,47 @@
 - Integration Flcs
 - Statistic Prints
 - Claude
-- Statistics
+- Navbar Logo (Horizontal Wordmark)
 - Javascript
+- ImportSpis::SchemaSyncService Guide
+- IntegrationFilleasController
+- Statistics::AgeBreakdown spec
 - Statistics
-- Config
-- Statistic Prints
-- Statistics
-- Statistic Prints
+- Pages README — no-Pundit-policy design rationale
 - Community 395
 - Statistic With Integrations Prints
 - Community 411
 - Statisticwithintegrations
 - Imports
+- statistic_with_integrations-logo.svg
+- LegendSpisController
 - Statistic Prints
 - Statistic Spi Prints
-- Statistics
-- Statistic Prints
 - Statistic Spi Prints
 - Statistic Spi Prints
-- Statistic Spi Prints
-- Claude
+- CodeGuide guide: Statistics::ProvisionalRevocationBreakdown
 - Images
 - Statistics
 - Claude
 - Controllers
-- Statistic Prints
-- Provvisorie
-- Community 410
-- Community 410
-- Changelog
+- StatisticSpi request spec
+- StatisticPrints::SingleSeriesBarChart
+- ApplicationPolicy
+- models
+- user
 - Statisticspiprints
 - Controllers
 - Db
 - Claude
-- Controllers
+- distance_in_words
 - Statistic With Integrations Prints
 - Controllers
 - Statistic Spi
-- Statistic Prints
-- Community 410
-- Community 410
-- Policies
-- Statistic Spi Prints
+- ImportsController
+- StatisticPrintsController
+- IntegrationFlcs::ComparisonService
+- Imports::HeaderNormalizer Guide
+- StatisticWithIntegrations::FilleaCorrection
 - Statisticspiprints
 - Statistic Spi Prints
 - Controllers
@@ -238,42 +241,53 @@
 - Fitupe
 - Import Spis
 - Controllers
-- Community 410
-- Statistic Spi Prints
+- Statistics::CategoryBreakdown
+- admin
+- StatisticSpi::ReconciledIscrittiByComprensorio spec
 - Controllers
 - Controllers
 - Community 402
 - Claude
-- Jobs
+- IntegrationFlcUploadsController
 - Main Logo
-- Statistic
-- Community 403
+- Nazionalita icon (people + rainbow flag)
+- Import
+- ManagerPolicy
 - Community 389
 - Bin
 - Statistic Prints
 - Statistic
-- Config
+- StatisticSpiPrints::CategoryBarChart
 - Claude
 - Statistic Spi Prints
-- Claude
-- Statistic Spi Prints
+- Statistics::AnnualProgression
+- production
 - Support
-- Package
+- cache.yml
 - Statistic
 - Statistic
 - Statistic
 - Statistic Prints
 - Statistic Prints
-- Community 410
+- messages
+- attributes
+- StatisticSpi::AgeBreakdown
+- StatisticSpi::CessazioniBreakdown
+- StatisticSpi::TotalMembersComparison
 - Javascript
-- Community 221
-- Code Guide
-- .rubocop
+- Statistics::AgeBreakdown
+- Statistics::EmploymentStatusBreakdown
+- Statistics::WorkStatusBreakdown
+- mailer
 - Legends
-- Helpers
+- CodeGuide/README.md
+- integration_flc_upload_form
+- PagesController
+- TotalMembersForm
+- spi_comparison_chart_controller.js
 - Models
-- Package
-- Models
+- IntegrationFlcs::AnagrafeCsvParser
+- .draw
 - Statistic Prints
 - Statistic With Integrations
 - Claude Code Logo
@@ -284,28 +298,47 @@
 - Statistic
 - Statistic
 - Statistic
-- Helpers
+- StatisticSpi::MultipleDelegationsBreakdown
 - User
 - User
 - Policies
 - Statistic With Integrations
+- tipologie_delega_breakdown.rb
 - Pwa
-- 406 Unsupported Browser
-- Initializers
+- StatisticSpi::TipologieDelegaBreakdown
+- Statistics::GenderBreakdown
+- Statistics::NationalityBreakdown
+- Statistics::ProvisionalRevocationBreakdown
+- failure
+- csv
+- StatisticSpi::ProvvisorieBreakdown
+- Statistics::CategoryCrossBreakdown
+- .call
+- Statistics::MembershipTypeBreakdown
+- default
+- cable
+- cache
+- queue
 - Statistic Prints
 - Jobs
 - Jobs
+- registrations
 - User
+- export
 - User
+- table_headers
 - Service Worker
 - Application Policy
 - Assets
-- Statistic Prints
-- Ci
-- Kamal
-- Rake
-- Thrust
+- import_spi
+- StatisticPrints::CoverPage
+- FITUPE.md Naming & Logo Document
+- multiple_delegations_breakdown.rb
+- StatisticSpiPrints::CoverPage
+- Sezioni commentate
+- development
 - Fitupe
+- primary
 - Statistic Spi Prints
 - Content Security Policy
 - Filter Parameter Logging
@@ -314,113 +347,216 @@
 - Cable Schema
 - 404
 - 400
-- Integration Flcs
+- test
+- devise
+- it
+- integration_flc
+- legend
+- legend_spi
+- formats
+- env
+- steps
+- ImportForm
+- StatisticWithIntegrationsPrintsController
+- comparison_chart_controller.js
+- pie_chart_controller.js
+- trix_controller.js
+- ApplicationRecord
+- Imports::SchemaSyncService
+- StatisticPrints::TableStyle
+- StatisticSpiPrints::MotivoCessazionePercentageTable
+- StatisticSpiPrints::ProvvisorieTable
+- export
+- actions
+- integration_fillea
+- zoning
+- prompts
+- submit
+- local
+- ci.yml
+- postgres
+- StatisticSpiController
+- totals_page.rb
+- .call
+- Statistics page (/statistics)
+- passwords
+- delete
+- edit
+- new
+- date
+- statistics/total_members_comparison.rb
+- bulk_delete
+- clear_solid_queue_finished_jobs
+- Admin::ApplicationController
+- ImportDashboard
 - Statistic Prints
 - Statistic Prints
 - Statistic Prints
 - Statistic Prints
 - Statistic Prints
 - Statistic Prints
+- ImportSpiDashboard
+- comparison_service.rb
+- StatisticPrints
+- Fitupe
+- confirmations
+- sessions
+- dashboard
+- history_index
+- history_show
+- index
+- integration_fillea
+- integration_flc
+- legend
+- user
+- zoning
+- CreateActiveStorageTables
+- CreateActionTextTables
+- IntegrationFilleaDashboard
+- IntegrationFlcDashboard
+- LegendDashboard
+- LegendSpiDashboard
+- UserDashboard
 - Dashboards
+- ZoningDashboard
+- ApplicationMailer
+- ImportPolicy
+- ImportSpiPolicy
+- en
+- about_x_hours
+- about_x_months
+- about_x_years
+- almost_x_years
+- less_than_x_minutes
+- over_x_years
+- x_days
+- x_minutes
+- DeviseCreateUsers
+- AddLockableToUsers
+- CreateZonings
+- CreateImports
+- CreateIntegrationFilleas
+- CreateIntegrationFlcs
+- AddCategoriaToImports
+- CreateLegends
+- CreateImportsSpi
+- Fitupe
+- inherit_gem
+- Import SPI logo icon, blue gradient (original version)
+- bundler-audit.yml
+- LegendSpi Index/Default Icon
+- LegendSpi New/Create Icon
+- LegendSpi Show Icon
+- Main Logo SVG (Asset Pipeline Copy)
+- zoning-logo-destroy.svg (destroy action, red)
+- zoning-logo-new.svg (new action, orange/green)
+- User::GENDERS
+- ImportSpis::CsvImporterService Guide
+- IntegrationFillea Model Guide
+- IntegrationFlcs::AnagrafeCsvParser Guide
+- Legend Model Guide
+- LegendSpi Model Guide
+- LegendSpisController Guide
+- CodeGuide guide: Statistics::CategoryBreakdown
+- CodeGuide guide: Statistics::DelegationTypeBreakdown
+- CodeGuide guide: Statistics::GenderBreakdown
+- CodeGuide guide: Statistics::WorkStatusBreakdown
+- CodeGuide guide: Statistics::ZoningPeriodScope
+- Bootstrap Alert Component API
+- ActionText Allowed Tags Config
+- Database Seeds
+- Fitupe Favicon (public/icon.svg)
+- Devise Sessions New View
+- IntegrationFilleas request spec
+- StatisticWithIntegrationsPrints request spec
+- Zonings request spec
+- ImportSpis::CsvImporterService spec
+- Imports::CsvImporterService spec
+- Imports::HeaderNormalizer spec
+- Imports::SchemaSyncService spec
+- IntegrationFlcs::AnagrafeCsvParser spec
+- IntegrationFlcs::ComparisonService spec
+- Statistics::ProvisionalRevocationBreakdown spec
+- Zoning prefix-based region/comprensorio hierarchy (no FK, encoded in codice_azzonamento)
+- regionale?/comprensori_di reuse pattern across statistics services
 
 ## God Nodes (most connected - your core abstractions)
-1. `Zoning` - 41 edges
-2. `Statistics::TotalMembersComparison` - 29 edges
-3. `count()` - 27 edges
-4. `ComparisonService` - 25 edges
-5. `StatisticPrints::PageLayout` - 25 edges
-6. `PieChart` - 24 edges
-7. `CsvImporterService` - 24 edges
-8. `Statistics::TotalMembersComparison` - 23 edges
-9. `ZoningsController` - 22 edges
-10. `Import` - 22 edges
+1. `Zoning` - 49 edges
+2. `ApplicationController` - 27 edges
+3. `Statistics::TotalMembersComparison` - 26 edges
+4. `StatisticPrints::PageLayout` - 25 edges
+5. `messages` - 25 edges
+6. `Import` - 23 edges
+7. `Statistics::TotalMembersComparison` - 23 edges
+8. `StatisticPrints::PieChart` - 21 edges
+9. `StatisticPrints::ReportPdf` - 21 edges
+10. `CLAUDE.md project guide` - 21 edges
 
 ## Surprising Connections (you probably didn't know these)
-- `TotalMembersComparison` --semantically_similar_to--> `Statistics::TotalMembersComparison`  [INFERRED] [semantically similar]
-  app/services/statistic_spi/total_members_comparison.rb → CodeGuide/Statistics/total_members_comparison.md
-- `ZoningPeriodScope` --semantically_similar_to--> `StatisticSpi::ZoningPeriodScope`  [EXTRACTED] [semantically similar]
-  app/services/statistics/zoning_period_scope.rb → CodeGuide/StatisticSpi/zoning_period_scope.md
-- `ComparisonService` --rationale_for--> `Regional/Provincial Candidate Union Fallback (Opposite of ZoningPeriodScope)`  [EXTRACTED]
-  app/services/integration_flcs/comparison_service.rb → CodeGuide/IntegrationFlcs/comparison_service.md
-- `CsvImporterService` --rationale_for--> `PostgreSQL COPY over insert_all for Bulk CSV Load`  [EXTRACTED]
-  app/services/import_spis/csv_importer_service.rb → CodeGuide/Imports/csv_importer_service.md
-- `CsvImporterService` --rationale_for--> `Three-Way Column Type Classification (date/decimal/string)`  [EXTRACTED]
-  app/services/import_spis/csv_importer_service.rb → CodeGuide/ImportSpis/schema_sync_service.md
+- `L'intero controller — CRUD standard, la stessa forma di `IntegrationFilleasController`` --references--> `IntegrationFilleasController`  [INFERRED]
+  CodeGuide/Legends/legends_controller.md → app/controllers/integration_filleas_controller.rb
+- `L'intero controller — CRUD standard sulla radice di tutta la gerarchia geografica` --references--> `IntegrationFilleasController`  [INFERRED]
+  CodeGuide/Zonings/zonings_controller.md → app/controllers/integration_filleas_controller.rb
+- `L'intero controller — CRUD standard, la stessa forma di `IntegrationFilleasController`` --references--> `IntegrationFlcsController`  [INFERRED]
+  CodeGuide/Legends/legends_controller.md → app/controllers/integration_flcs_controller.rb
+- `L'intero controller — CRUD standard sulla radice di tutta la gerarchia geografica` --references--> `IntegrationFlcsController`  [INFERRED]
+  CodeGuide/Zonings/zonings_controller.md → app/controllers/integration_flcs_controller.rb
+- `L'intero controller — CRUD standard, la stessa forma di `IntegrationFilleasController`` --references--> `LegendSpisController`  [INFERRED]
+  CodeGuide/Legends/legends_controller.md → app/controllers/legend_spis_controller.rb
 
 ## Import Cycles
 - None detected.
 
 ## Hyperedges (group relationships)
-- **StatisticSpi breakdown services share regional/non-regional comprensorio test pattern** — statistic_spi_age_breakdown_spec_agebreakdown, statistic_spi_cessazioni_breakdown_spec_cessazionibreakdown, statistic_spi_multiple_delegations_breakdown_spec_multipledelegationsbreakdown, statistic_spi_provvisorie_breakdown_spec_provvisoriebreakdown, statistic_spi_tipologie_delega_breakdown_spec_tipologiedelegabreakdown [INFERRED 0.85]
-- **ReportPdf assembles ZoningDividerPage, page classes, and LegendSpi/TotalMembersForm into the SPI report flow** — models_legend_spi_legendspi, models_total_members_form_totalmembersform [EXTRACTED 1.00]
-- **StatisticSpi breakdown services orchestrated by TotalMembersComparison** — app_services_statistic_spi_age_breakdown, app_services_statistic_spi_cessazioni_breakdown, app_services_statistic_spi_multiple_delegations_breakdown, app_services_statistic_spi_provvisorie_breakdown, app_services_statistic_spi_tipologie_delega_breakdown, app_services_statistic_spi_total_members_comparison [INFERRED 0.85]
-- **TotalMembersComparison result-struct pattern across namespaces** — app_services_statistic_with_integrations_total_members_comparison, app_services_statistic_spi_total_members_comparison [INFERRED 0.75]
-- **Prawn PDF bar-chart renderers mirroring screen Stimulus chart controllers** — app_services_statistic_prints_single_series_bar_chart, app_services_statistic_spi_prints_bar_chart, app_services_statistic_spi_prints_category_bar_chart, app_services_statistic_spi_prints_grouped_category_bar_chart [INFERRED 0.80]
-- **ReportPdf assembles StatisticSpiPrints page classes** — app_services_statistic_spi_prints_report_pdf, app_services_statistic_spi_prints_totals_page, app_services_statistic_spi_prints_multiple_delegations_page, app_services_statistic_spi_prints_tipologie_delega_page, app_services_statistic_spi_prints_provvisorie_page, app_services_statistic_spi_prints_legend_page, app_services_statistic_spi_prints_zoning_divider_page [EXTRACTED 0.90]
-- **TotalMembersForm as shared lookup for Zoning/Legend/LegendSpi** — models_total_members_form_totalmembersform, models_zoning, app_models_legend_spi [EXTRACTED 1.00]
-- **LegendSpi resource CRUD scaffold (controller/model/dashboard/admin/helper)** — controllers_legend_spis_controller_legendspiscontroller, models_legend_spi_legendspi, dashboards_legend_spi_dashboard_legendspidashboard, admin_legend_spis_controller_legendspiscontroller, app_helpers_legend_spi_helper_legendspihelper [INFERRED 0.85]
-- **LegendSpi CRUD resource stack** — db_migrate_20260806184441_create_legend_spis, app_models_legend_spi, spec_factories_legend_spis, spec_models_legend_spi_spec, spec_requests_legend_spis_spec, spec_policies_legend_spi_policy_spec [INFERRED 0.85]
-- **Zoning.regionale?/comprensori_di logic reused across statistics correction and print services** — models_zoning_zoning [INFERRED 0.85]
-- **Three independent StatisticSpiPrints bar-chart reimplementations** — codeguide_statisticspiprints_bar_chart_barchart, codeguide_statisticspiprints_category_bar_chart_categorybarchart, codeguide_statisticspiprints_grouped_category_bar_chart_groupedcategorybarchart [EXTRACTED 0.90]
-- **Attivi/SPI Parallel Domain Pattern (No Polymorphism)** — models_legend_legend, models_legend_spi_legendspi, models_import_spi_importspi [INFERRED 0.85]
 - **DISTINCT ON primary-comprensorio reconciliation pattern** — codeguide_statisticspi_reconciled_iscritti_by_comprensorio_reconcilediscrittibycomprensorio, codeguide_statisticspi_age_breakdown_agebreakdown, codeguide_statisticspi_multiple_delegations_breakdown_multipledelegationsbreakdown [EXTRACTED 0.90]
 - **Regional-scope-first breakdown recipe built on ZoningPeriodScope** — codeguide_statisticspi_zoning_period_scope_zoningperiodscope, codeguide_statisticspi_age_breakdown_agebreakdown, codeguide_statisticspi_cessazioni_breakdown_cessazionibreakdown, codeguide_statisticspi_multiple_delegations_breakdown_multipledelegationsbreakdown, codeguide_statisticspi_provvisorie_breakdown_provvisoriebreakdown, codeguide_statisticspi_tipologie_delega_breakdown_tipologiedelegabreakdown [EXTRACTED 0.90]
-- **ImportSpis Twin Pipeline Sharing HeaderNormalizer** — import_spis_schema_sync_service_schemasyncservice, import_spis_csv_importer_service_csvimporterservice, imports_header_normalizer_headernormalizer [EXTRACTED 1.00]
-- **SinCGIL Import Three-Step Pipeline** — imports_header_normalizer_headernormalizer, imports_schema_sync_service_schemasyncservice, imports_csv_importer_service_csvimporterservice [EXTRACTED 1.00]
-- **Stampa Statistiche SPI PDF branding assets and controller** — app_assets_images_statistic_prints_cover_background_spi_image, app_assets_images_statistic_prints_backcover_background_spi_image, app_assets_images_statistic_prints_logo_cgil_spi_image, controllers_statistic_spi_prints_controller_statisticspiprintscontroller [INFERRED 0.75]
-- **Statistiche SPI feature icon palette (regionale/cessazioni/deleghe multiple/provvisorie/logo)** — app_assets_images_statistic_statistic_spi_logo_icon, app_assets_images_statistic_cessazioni_icon, app_assets_images_statistic_multiplespi_icon, app_assets_images_statistic_provvisorie_icon, app_assets_images_statistic_logospi_icon [INFERRED 0.75]
-- **FLC Anagrafe Correction Integration Flow** — models_integration_flc, app_services_statistic_with_integrations_flc_correction_rationale [INFERRED 0.85]
-- **Three table classes sharing TableStyle (comparison / percentage / single-year)** — codeguide_statisticprints_comparison_table_comparisontable, codeguide_statisticprints_percentage_table_percentagetable, codeguide_statisticprints_single_year_table_singleyeartable, codeguide_statisticprints_category_cross_table_categorycrosstable, codeguide_statisticprints_table_style_tablestyle [EXTRACTED 1.00]
-- **Two-column bounding_box(height: top) with cursor capture pattern** — codeguide_statisticprints_nationality_gender_page_nationalitygenderpage, codeguide_statisticprints_work_status_age_page_workstatusagepage, codeguide_statisticprints_category_gender_nationality_page_categorygendernationalitypage, codeguide_statisticprints_nationality_gender_page_cursor_after_capture [EXTRACTED 1.00]
-- **ReportPdf CONTENT_PAGES sequence** — codeguide_statisticprints_regional_page_regionalpage, codeguide_statisticprints_categories_page_categoriespage, codeguide_statisticprints_employment_status_page_employmentstatuspage, codeguide_statisticprints_membership_types_page_membershiptypespage, codeguide_statisticprints_provisional_revocations_page_provisionalrevocationspage, codeguide_statisticprints_nationality_gender_page_nationalitygenderpage, codeguide_statisticprints_work_status_age_page_workstatusagepage, codeguide_statisticprints_category_gender_nationality_page_categorygendernationalitypage [EXTRACTED 1.00]
+- **Three independent StatisticSpiPrints bar-chart reimplementations** — codeguide_statisticspiprints_bar_chart_barchart, codeguide_statisticspiprints_category_bar_chart_categorybarchart, codeguide_statisticspiprints_grouped_category_bar_chart_groupedcategorybarchart [EXTRACTED 0.90]
+- **ReportPdf assembles StatisticSpiPrints page classes** — app_services_statistic_spi_prints_report_pdf, app_services_statistic_spi_prints_totals_page, app_services_statistic_spi_prints_multiple_delegations_page, app_services_statistic_spi_prints_tipologie_delega_page, app_services_statistic_spi_prints_provvisorie_page, app_services_statistic_spi_prints_legend_page, app_services_statistic_spi_prints_zoning_divider_page [EXTRACTED 0.90]
+- **Annual/monthly progression page family** — codeguide_statistics_annual_progression_annualprogression, codeguide_statistics_annual_category_progression_annualcategoryprogression, codeguide_statistics_monthly_category_progression_monthlycategoryprogression, codeguide_statistics_annual_progression_progression_year_partial [EXTRACTED 1.00]
+- **FILLEA/FLC integration recalibration flow** — codeguide_statisticwithintegrations_total_members_comparison_totalmemberscomparison, codeguide_statisticwithintegrations_fillea_correction_filleacorrection, codeguide_statisticwithintegrations_flc_correction_flccorrection, codeguide_statistics_total_members_comparison_totalmemberscomparison, codeguide_statisticwithintegrations_total_members_comparison_recalibrate [EXTRACTED 1.00]
+- **Rails security audit toolchain** — claude_brakeman, claude_bundler_audit, claude_secure_headers, claude_security_auditing [EXTRACTED 1.00]
+- **Raw-percentages comprensori pie charts** — codeguide_statisticspiprints_cessazioni_page_cessazionipage, codeguide_statisticspiprints_provvisorie_page_provvisoriepage, codeguide_statisticspiprints_cessazioni_page_statisticprints_piechart, codeguide_statisticspiprints_cessazioni_page_raw_percentages_pie, codeguide_statisticspiprints_cessazioni_page_comprensori_colors [EXTRACTED 1.00]
 - **SPI report content pages (CONTENT_PAGES)** — codeguide_statisticspiprints_totals_page_totalspage, codeguide_statisticspiprints_multiple_delegations_page_multipledelegationspage, codeguide_statisticspiprints_tipologie_delega_page_tipologiedelegapage, codeguide_statisticspiprints_cessazioni_page_cessazionipage, codeguide_statisticspiprints_provvisorie_page_provvisoriepage, codeguide_statisticspiprints_age_classes_page_ageclassespage [EXTRACTED 1.00]
 - **Two-column side-by-side bounding_box layout** — codeguide_statisticspiprints_totals_page_totalspage, codeguide_statisticspiprints_tipologie_delega_page_tipologiedelegapage, codeguide_statisticspiprints_cessazioni_page_cessazionipage, codeguide_statisticspiprints_provvisorie_page_provvisoriepage, codeguide_statisticspiprints_totals_page_side_by_side_bounding_box [EXTRACTED 1.00]
-- **Raw-percentages comprensori pie charts** — codeguide_statisticspiprints_cessazioni_page_cessazionipage, codeguide_statisticspiprints_provvisorie_page_provvisoriepage, codeguide_statisticspiprints_cessazioni_page_statisticprints_piechart, codeguide_statisticspiprints_cessazioni_page_raw_percentages_pie, codeguide_statisticspiprints_cessazioni_page_comprensori_colors [EXTRACTED 1.00]
-- **FILLEA/FLC integration recalibration flow** — codeguide_statisticwithintegrations_total_members_comparison_totalmemberscomparison, codeguide_statisticwithintegrations_fillea_correction_filleacorrection, codeguide_statisticwithintegrations_flc_correction_flccorrection, codeguide_statistics_total_members_comparison_totalmemberscomparison, codeguide_statisticwithintegrations_total_members_comparison_recalibrate [EXTRACTED 1.00]
-- **Annual/monthly progression page family** — codeguide_statistics_annual_progression_annualprogression, codeguide_statistics_annual_category_progression_annualcategoryprogression, codeguide_statistics_monthly_category_progression_monthlycategoryprogression, codeguide_statistics_annual_progression_progression_year_partial [EXTRACTED 1.00]
-- **Rails security audit toolchain** — claude_brakeman, claude_bundler_audit, claude_secure_headers, claude_security_auditing [EXTRACTED 1.00]
+- **ReportPdf CONTENT_PAGES sequence** — codeguide_statisticprints_regional_page_regionalpage, codeguide_statisticprints_categories_page_categoriespage, codeguide_statisticprints_employment_status_page_employmentstatuspage, codeguide_statisticprints_membership_types_page_membershiptypespage, codeguide_statisticprints_provisional_revocations_page_provisionalrevocationspage, codeguide_statisticprints_nationality_gender_page_nationalitygenderpage, codeguide_statisticprints_work_status_age_page_workstatusagepage, codeguide_statisticprints_category_gender_nationality_page_categorygendernationalitypage [EXTRACTED 1.00]
+- **Three table classes sharing TableStyle (comparison / percentage / single-year)** — codeguide_statisticprints_comparison_table_comparisontable, codeguide_statisticprints_percentage_table_percentagetable, codeguide_statisticprints_single_year_table_singleyeartable, codeguide_statisticprints_category_cross_table_categorycrosstable, codeguide_statisticprints_table_style_tablestyle [EXTRACTED 1.00]
+- **Two-column bounding_box(height: top) with cursor capture pattern** — codeguide_statisticprints_nationality_gender_page_nationalitygenderpage, codeguide_statisticprints_work_status_age_page_workstatusagepage, codeguide_statisticprints_category_gender_nationality_page_categorygendernationalitypage, codeguide_statisticprints_nationality_gender_page_cursor_after_capture [EXTRACTED 1.00]
+- **Statistiche SPI feature icon palette (regionale/cessazioni/deleghe multiple/provvisorie/logo)** — app_assets_images_statistic_statistic_spi_logo_icon, app_assets_images_statistic_cessazioni_icon, app_assets_images_statistic_multiplespi_icon, app_assets_images_statistic_provvisorie_icon, app_assets_images_statistic_logospi_icon [INFERRED 0.75]
+- **TotalMembersComparison result-struct pattern across namespaces** — app_services_statistic_with_integrations_total_members_comparison, app_services_statistic_spi_total_members_comparison [INFERRED 0.75]
+- **Prawn PDF bar-chart renderers mirroring screen Stimulus chart controllers** — app_services_statistic_prints_single_series_bar_chart, app_services_statistic_spi_prints_bar_chart, app_services_statistic_spi_prints_category_bar_chart, app_services_statistic_spi_prints_grouped_category_bar_chart [INFERRED 0.80]
+- **FLC Anagrafe Correction Integration Flow** — models_integration_flc, app_services_statistic_with_integrations_flc_correction_rationale [INFERRED 0.85]
+- **LegendSpi CRUD resource stack** — db_migrate_20260806184441_create_legend_spis, app_models_legend_spi, spec_factories_legend_spis, spec_models_legend_spi_spec, spec_requests_legend_spis_spec, spec_policies_legend_spi_policy_spec [INFERRED 0.85]
+- **StatisticSpi breakdown services orchestrated by TotalMembersComparison** — app_services_statistic_spi_age_breakdown, app_services_statistic_spi_cessazioni_breakdown, app_services_statistic_spi_multiple_delegations_breakdown, app_services_statistic_spi_provvisorie_breakdown, app_services_statistic_spi_tipologie_delega_breakdown, app_services_statistic_spi_total_members_comparison [INFERRED 0.85]
 
-## Communities (454 total, 255 thin omitted)
+## Communities (585 total, 324 thin omitted)
 
 ### Community 0 - "Statisticprints"
 Cohesion: 0.06
 Nodes (51): StatisticPrints::BackCoverPage, StatisticPrints::BarChart, StatisticPrints::CategoriesPage, StatisticPrints::CategoryCrossTable, Count/% column pairs with colspan headers, primary blue 158CBA and vertical group separators, StatisticPrints::CategoryGenderNationalityPage, StatisticPrints::ComparisonTable, Green/red coloring by sign of diff (SUCCESS/DANGER) (+43 more)
 
-### Community 1 - "Statistic Prints"
-Cohesion: 0.06
-Nodes (25): IntegrationFilleasController, IntegrationFlcsController, ZoningsController, ApplicationHelper, IntegrationFilleaHelper, IntegrationFlcHelper, LegendHelper, ZoningHelper (+17 more)
+### Community 1 - "Stimulus Controllers Manifest (index.js)"
+Cohesion: 0.49
+Nodes (10): application.js (JS entry point), BarChartController (Stimulus), ComparisonChartController (Stimulus), FlashController (Stimulus), GroupedBarChartController (Stimulus), Stimulus controllers manifest (index.js), Stimulus Controllers Manifest (index.js), PieChartController (Stimulus) (+2 more)
 
 ### Community 2 - "Statistics"
 Cohesion: 0.07
 Nodes (15): Statistics, Statistics::AnnualCategoryProgression, Statistics::AnnualCategoryProgression::Gap, Statistics::AnnualCategoryProgression::Row, Statistics, Statistics::AnnualProgression, Statistics::AnnualProgression::Gap, Statistics::AnnualProgression::Result (+7 more)
 
 ### Community 3 - "Statistic With Integrations"
-Cohesion: 0.08
-Nodes (12): StatisticWithIntegrations, StatisticWithIntegrations::FilleaCorrection, StatisticWithIntegrations::FilleaCorrection::Result, StatisticWithIntegrations::FilleaCorrection::Row, StatisticWithIntegrations, StatisticWithIntegrations::FlcCorrection, StatisticWithIntegrations::FlcCorrection::Result, StatisticWithIntegrations::FlcCorrection::Row (+4 more)
+Cohesion: 0.06
+Nodes (11): IntegrationFlcsController, StatisticWithIntegrationsController, IntegrationFlc, StatisticWithIntegrations, StatisticWithIntegrations::FlcCorrection, StatisticWithIntegrations::FlcCorrection::Result, StatisticWithIntegrations::FlcCorrection::Row, StatisticWithIntegrations (+3 more)
 
-### Community 4 - "Statistic Spi Prints"
-Cohesion: 0.08
-Nodes (23): Import SPI logo icon, blue gradient (original version), Import SPI logo icon, green gradient (updated version), Import, IntegrationFillea Model Guide, Italian Locale File, Database Schema, CreateZonings, CreateImports (+15 more)
+### Community 4 - "RSpec Rails Helper Config"
+Cohesion: 0.40
+Nodes (5): ImportSpi Factory, Import Factory, IntegrationFillea Factory, Legend Factory, RSpec Rails Helper Config
 
-### Community 5 - "Statistics"
-Cohesion: 0.09
-Nodes (8): Statistics, Statistics::CategoryCrossBreakdown, Statistics::CategoryCrossBreakdown::Cell, Statistics::CategoryCrossBreakdown::Row, Statistics, Statistics::TotalMembersComparison, Statistics::TotalMembersComparison::Result, Statistics::TotalMembersComparison::Row
+### Community 8 - "user FactoryBot factory"
+Cohesion: 0.43
+Nodes (7): users table (schema.rb), davo admin User seed, user FactoryBot factory, User model spec, rails_helper RSpec configuration, Pages request spec, spec_helper RSpec configuration
 
-### Community 6 - "Statistic Spi Prints"
-Cohesion: 0.08
-Nodes (7): StatisticPrints, StatisticPrints::PercentageTable, StatisticPrints, StatisticPrints::TableStyle, StatisticSpiPrints::MotivoCessazionePercentageTable, StatisticSpiPrints, StatisticSpiPrints::ProvvisorieTable
-
-### Community 7 - "Statistics"
-Cohesion: 0.08
-Nodes (16): LegendSpisController, Legenda SPI destroy-action icon, red gradient, Legenda SPI edit-action icon, orange gradient, StatisticPrints::LegendContent, Legend Model Guide, LegendSpi Model Guide, ActionText Allowed Tags Config, LegendSpiDashboard (+8 more)
-
-### Community 8 - "Models"
-Cohesion: 0.09
-Nodes (18): Admin::UsersController, User::GENDERS, PagesController, UserDashboard, users table (schema.rb), davo admin User seed, Database Seeds, DeviseCreateUsers (+10 more)
-
-### Community 9 - "Policies"
-Cohesion: 0.11
-Nodes (11): IntegrationFilleaPolicy, IntegrationFlcPolicy, LegendPolicy, ManagerPolicy, ManagerPolicy::Scope, ZoningPolicy, User Factory, IntegrationFilleaPolicy Spec (+3 more)
+### Community 9 - "users.rb"
+Cohesion: 0.14
+Nodes (4): IntegrationFilleaPolicy, IntegrationFlcPolicy, LegendPolicy, ZoningPolicy
 
 ### Community 10 - "Imports"
 Cohesion: 0.08
@@ -447,8 +583,8 @@ Cohesion: 0.09
 Nodes (22): `chart_height`, `section_gap` *(privati)*, code:ruby (module StatisticPrints), code:ruby (def chart_height), code:ruby (MAX_CHART_HEIGHT_MM = 90), code:ruby (def self.draw(...) = new(...).draw), code:ruby (def draw), code:ruby (def draw_error(message)), code:ruby (def draw_heading(result)) (+14 more)
 
 ### Community 17 - "Statistics"
-Cohesion: 0.12
-Nodes (16): Statistics::AnnualCategoryProgression, Statistics::AnnualProgression, AnnualProgressionForm, statistics/_progression_year.html.erb (reads Row#label), Statistics::MonthlyCategoryProgression, StatisticsController, TotalMembersForm, comprensori section (regional per-province rows) (+8 more)
+Cohesion: 0.18
+Nodes (9): comprensori section (regional per-province rows), Statistics::DelegationTypeBreakdown, Zoning model (regionale?, comprensori_di), Cassa Edile external archive, StatisticWithIntegrations::FilleaCorrection, IntegrationFillea (yearly per province), Anagrafe FLC external archive, StatisticWithIntegrations::FlcCorrection (+1 more)
 
 ### Community 18 - "Statistics"
 Cohesion: 0.09
@@ -458,25 +594,21 @@ Nodes (22): `band_case_sql` *(privato)*, `BANDS`, `AGE_EXPR` (costanti), `build_
 Cohesion: 0.09
 Nodes (22): `build_result` — il punto di assemblaggio, `call` — quattro chiamate, tre livelli di severità sui dati mancanti, code:ruby (module StatisticWithIntegrations), code:ruby (def recalibrate(count_anno:, count_precedente:, diff_anno:, ), code:ruby (# Riusa Statistics::TotalMembersComparison per tutte le sezi), code:ruby (Result = Struct.new(:zoning, :mese, :anno, :anno_precedente,), code:ruby (def call), code:ruby (def build_result(base, fillea_anno, fillea_precedente, flc_a) (+14 more)
 
-### Community 20 - "Statistic With Integrations"
-Cohesion: 0.18
-Nodes (6): ApplicationController, Admin::ApplicationController, ApplicationPolicy#admin?, ApplicationController, ApplicationPolicy, Scope
-
 ### Community 21 - "Statistic Spi Prints"
 Cohesion: 0.16
 Nodes (21): Import Destroy Action Icon (red download glyph), Import Edit Action Icon (orange download glyph), Import Index/Default Icon (blue download glyph), Import New Action Icon (green download glyph), Import Show Action Icon (light blue download glyph), FILLEA CGIL Federation Badge Logo, IntegrationFillea Destroy Action Icon (red swap-arrows glyph), IntegrationFillea Edit Action Icon (orange swap-arrows glyph) (+13 more)
 
-### Community 22 - "Statistic Prints"
-Cohesion: 0.11
-Nodes (4): ImportForm, ImportsController, ImportForm, ImportForm Spec
+### Community 22 - "failure"
+Cohesion: 0.04
+Nodes (47): subject, confirmed, send_instructions, confirmations, failure, mailer, omniauth_callbacks, passwords (+39 more)
 
 ### Community 23 - "Statistic Prints"
-Cohesion: 0.09
-Nodes (20): code:ruby (class IntegrationFilleasController < ApplicationController), code:ruby (def index), code:ruby (def create), code:ruby (def integration_fillea_params), Codice completo, `create`, `update`, `destroy` — nessuna sorpresa, ed è voluto, `index`, `integration_fillea_params` *(privato)* (+12 more)
+Cohesion: 0.17
+Nodes (11): code:ruby (class IntegrationFilleasController < ApplicationController), code:ruby (def index), code:ruby (def create), code:ruby (def integration_fillea_params), Codice completo, `create`, `update`, `destroy` — nessuna sorpresa, ed è voluto, `index`, `integration_fillea_params` *(privato)* (+3 more)
 
-### Community 24 - "Statistics"
-Cohesion: 0.11
-Nodes (12): ImportCsvJob, ImportSpiCsvJob, IntegrationFlcUploadForm, IntegrationFlc Factory, Zoning Factory, ImportCsvJob Spec, ImportSpiCsvJob Spec, IntegrationFlc Spec (+4 more)
+### Community 25 - "ImportSpisController"
+Cohesion: 0.06
+Nodes (7): ImportSpisController, ApplicationJob, ImportCsvJob, ImportSpiCsvJob, ImportSpiForm, ImportSpis, ImportSpis::CsvImporterService
 
 ### Community 26 - "Controllers"
 Cohesion: 0.10
@@ -514,9 +646,9 @@ Nodes (19): A contrasting example: why `CessazioniBreakdown`/`ProvvisorieBreakdo
 Cohesion: 0.10
 Nodes (19): `build_result` *(privato)*, `build_row`, `missing_data_result` *(privati)*, `call`, code:ruby (module StatisticSpi), code:ruby (Result = Struct.new(:zoning, :mese, :anno, :anno_precedente,), code:ruby (Row = Struct.new(:zoning, :count_anno, :count_precedente, :d), code:ruby (def call), code:ruby (def build_result) (+11 more)
 
-### Community 35 - "Statistic Spi Prints"
-Cohesion: 0.12
-Nodes (8): zoning-logo-destroy.svg (destroy action, red), zoning-logo-edit.svg (edit action, orange), zoning-logo-new.svg (new action, orange/green), zoning-logo-show.svg (show action, light blue), Zonings README, ZoningsController, Zonings request spec, Zoning prefix-based region/comprensorio hierarchy (no FK, encoded in codice_azzonamento)
+### Community 36 - "format"
+Cohesion: 0.07
+Nodes (38): one, other, format, format, units, delimiter, format, precision (+30 more)
 
 ### Community 37 - "Statistic Spi Prints"
 Cohesion: 0.11
@@ -550,13 +682,17 @@ Nodes (18): `build_row` *(privato)*, `call`, code:ruby (module StatisticSpi), co
 Cohesion: 0.11
 Nodes (18): `BANDS`, `SHORT_LABELS`, `chart_labels` *(costanti e privato)*, code:ruby (module StatisticSpiPrints), code:ruby (# Pagina "Classi di Età": specchia il grafico Fasce d'Età di), code:ruby (# Niente bounding_box qui: un box con height pari a "tutto l), code:ruby (def draw), code:ruby (def draw_regional_and_comprensori(result)), code:ruby (def draw_chart_section(row, x, width, height, title_size:, t), code:ruby (BANDS = StatisticSpi::AgeBreakdown::BANDS) (+10 more)
 
-### Community 45 - "Integration Flcs"
-Cohesion: 0.12
-Nodes (19): Fitupe::Application configuration, Boot: Bundler & Bootsnap setup, Action Cable adapter configuration, Rails cache store configuration, PostgreSQL database connections configuration, Kamal deploy configuration, Rails application boot/initialize, Test Environment Configuration (+11 more)
+### Community 45 - "Devise Initializer Configuration"
+Cohesion: 0.67
+Nodes (3): Test Environment Configuration, Devise Initializer Configuration, route: devise_for :users
 
-### Community 48 - "Statistic Spi Prints"
-Cohesion: 0.22
-Nodes (3): StatisticPrints, StatisticPrints::PageLayout, StatisticSpiPrints::AgeClassesPage
+### Community 46 - "messages"
+Cohesion: 0.05
+Nodes (38): format, messages, template, one, other, errors, accepted, blank (+30 more)
+
+### Community 47 - "ApplicationController"
+Cohesion: 0.07
+Nodes (17): Admin, Admin::ImportSpisController, Admin, Admin::ImportsController, Admin, Admin::IntegrationFilleasController, Admin, Admin::IntegrationFlcsController (+9 more)
 
 ### Community 49 - "Statistics"
 Cohesion: 0.11
@@ -566,17 +702,9 @@ Nodes (17): code:ruby (module StatisticPrints), code:ruby (WARNING = "FF851B"), 
 Cohesion: 0.11
 Nodes (18): ❌ Anti-Pattern da Evitare, CLAUDE.md — Guida per Claude Code, code:block1 (Ruby:        >= 4.0.1), code:bash (# Setup), code:block2 (app/), code:ruby (# ✅ Migrazione con indice), code:ruby (# ✅ Sempre scoped all'utente), code:ruby (# Gemfile — gem comuni in questo progetto) (+10 more)
 
-### Community 51 - "Controllers"
-Cohesion: 0.12
-Nodes (6): LegendSpi Index/Default Icon, LegendSpi New/Create Icon, LegendSpi Show Icon, LegendSpiHelper, LegendSpisController Guide, LegendSpisController
-
-### Community 52 - "Controllers"
-Cohesion: 0.18
-Nodes (3): ImportSpis::CsvImporterService Guide, CsvImporterService, ImportSpis::CsvImporterService spec
-
-### Community 54 - "Statistics"
-Cohesion: 0.15
-Nodes (5): CodeGuide guide: Statistics::GenderBreakdown, Statistics::GenderBreakdown spec, Statistics::NationalityBreakdown spec, GenderBreakdown, NationalityBreakdown
+### Community 53 - "Zoning"
+Cohesion: 0.11
+Nodes (9): ZoningsController, Zoning, Codice completo, `create`, `update`, `destroy` — e perché `destroy` può fallire silenziosamente qui più che altrove, `index`, L'intero controller — CRUD standard sulla radice di tutta la gerarchia geografica, Sezioni commentate, `zoning_params` *(privato)* (+1 more)
 
 ### Community 55 - "Statistic With Integrations"
 Cohesion: 0.12
@@ -587,8 +715,8 @@ Cohesion: 0.12
 Nodes (16): `attachment_blocks`, `blocks`, `blocks_for`, code:ruby (module StatisticPrints), code:ruby (module_function), code:ruby (def blocks(rich_text)), code:ruby (def attachment_blocks(node)), code:ruby (def list_blocks(node)), code:ruby (def text_block(node)) (+8 more)
 
 ### Community 57 - "Policies"
-Cohesion: 0.14
-Nodes (15): Import.categoria_sql (COALESCE(categoria_sindacale, categoria)), statistics/_category_cross partial, Statistics::CategoryCrossBreakdown, StatisticPrints::CategoryCrossTable, Import model (SinCGIL rows), Statistics::ZoningPeriodScope, Statistics::CategoryBreakdown, Statistics::GenderBreakdown (+7 more)
+Cohesion: 0.16
+Nodes (12): statistics/_category_cross partial, Statistics::CategoryCrossBreakdown, StatisticPrints::CategoryCrossTable, Statistics::GenderBreakdown, Statistics::NationalityBreakdown, Statistics::ProvisionalRevocationBreakdown, Statistics::TotalMembersComparison, Statistics::WorkStatusBreakdown (+4 more)
 
 ### Community 58 - "Statistic Prints"
 Cohesion: 0.12
@@ -622,13 +750,9 @@ Nodes (16): code:ruby (module StatisticSpiPrints), code:ruby (# Grafico a barre 
 Cohesion: 0.12
 Nodes (16): `build_row` *(privato)*, `call`, `regional_result` — due politiche diverse per i dati mancanti, code:ruby (module StatisticWithIntegrations), code:ruby (# Confronta il totale iscritti Cassa Edile (IntegrationFille), code:ruby (Row = Struct.new(:zoning, :cassa_edile, :sincgil, :diff, key), code:ruby (def call), code:ruby (def dato_presente?(zoning) = IntegrationFillea.exists?(zonin), code:ruby (def build_row(zoning)) (+8 more)
 
-### Community 66 - "Statistic With Integrations"
-Cohesion: 0.14
-Nodes (3): ImportSpiForm, ImportSpisController, ImportSpis request spec
-
-### Community 68 - "Statistic Spi Prints"
-Cohesion: 0.13
-Nodes (5): CodeGuide guide: Statistics::ZoningPeriodScope, StatisticSpi::ZoningPeriodScope spec, Statistics::ZoningPeriodScope spec, ZoningPeriodScope, ZoningPeriodScope
+### Community 67 - "LegendsController"
+Cohesion: 0.11
+Nodes (8): LegendsController, Legend, Codice completo, `index`, L'intero controller — CRUD standard, la stessa forma di `IntegrationFilleasController`, `legend_params` *(privato)* — il quarto campo, `description`, `LegendsController`, Sezioni commentate
 
 ### Community 69 - "Imports"
 Cohesion: 0.12
@@ -654,37 +778,13 @@ Nodes (15): code:ruby (module StatisticSpiPrints), code:ruby (module StatisticSp
 Cohesion: 0.12
 Nodes (15): `build_row` *(privato)* — addizione pura, non differenza, `call`, `regional_result`, `dato_presente?`, `regionale?`, `province_zonings` — identici a `FilleaCorrection`, code:ruby (module StatisticWithIntegrations), code:ruby (# L'Anagrafe FLC (IntegrationFlc, un valore per provincia/an), code:ruby (Row = Struct.new(:zoning, :anagrafe, :diff, keyword_init: tr), code:ruby (def lookup_month), code:ruby (def build_row(zoning)), code:ruby (def missing_result(missing)) (+7 more)
 
-### Community 75 - "Policies"
-Cohesion: 0.14
-Nodes (8): Anagrafe FLC CSV Export, Cassa Edile, Integrazione Cassa Edile (FILLEA) — README, IntegrationFlcs::AnagrafeCsvParser Guide, Integrazione Anagrafe FLC — README, AnagrafeCsvParser, InvalidFile, IntegrationFlcs::AnagrafeCsvParser spec
-
-### Community 76 - "Statistic Prints"
-Cohesion: 0.14
-Nodes (3): IntegrationFilleasController Guide, IntegrationFilleasController, IntegrationFilleas request spec
+### Community 75 - "Integrazione Cassa Edile (FILLEA) — README"
+Cohesion: 0.50
+Nodes (4): Anagrafe FLC CSV Export, Cassa Edile, Integrazione Cassa Edile (FILLEA) — README, Integrazione Anagrafe FLC — README
 
 ### Community 77 - "Statistics Controller"
 Cohesion: 0.23
 Nodes (3): StatisticsController, AnnualProgressionForm, Statistics request spec
-
-### Community 78 - "Readme"
-Cohesion: 0.15
-Nodes (5): Bootstrap Alert Component API, connect(), disconnect(), addButton(), extendToolbar()
-
-### Community 79 - "Statistics"
-Cohesion: 0.15
-Nodes (5): Imports::SchemaSyncService Guide, SchemaSyncService, AddLockableToUsers, AddCategoriaToImports, Imports::SchemaSyncService spec
-
-### Community 84 - "Statistic Spi Prints"
-Cohesion: 0.25
-Nodes (3): route: resources :statistic_spi, StatisticSpi::TotalMembersComparison spec, TotalMembersComparison
-
-### Community 85 - "Statistic With Integrations"
-Cohesion: 0.20
-Nodes (5): CodeGuide guide: Statistics::DelegationTypeBreakdown, Statistics::DelegationTypeBreakdown spec, Statistics::MembershipTypeBreakdown spec, DelegationTypeBreakdown, MembershipTypeBreakdown
-
-### Community 86 - "Statistic Spi Prints"
-Cohesion: 0.15
-Nodes (3): IntegrationFlcs::ComparisonService Guide, ComparisonService, IntegrationFlcs::ComparisonService spec
 
 ### Community 87 - "Statistic Spi Prints"
 Cohesion: 0.13
@@ -694,13 +794,13 @@ Nodes (14): code:ruby (module StatisticPrints), code:ruby (LIST_INDENT_MM = 5), 
 Cohesion: 0.13
 Nodes (14): `build_row` *(privato)*, `call`, code:ruby (module Statistics), code:ruby (# Conta le pratiche Provvisorie (provvisoria = "SI") e le Re), code:ruby (Row = Struct.new(:tipologia, :count, :percentuale, keyword_i), code:ruby (def call), code:ruby (def build_row(tipologia, count)), code:ruby (def totale_iscritti) (+6 more)
 
-### Community 89 - "Package"
-Cohesion: 0.13
-Nodes (15): dependencies, autoprefixer@^10.5.3, bootstrap@^5.3.8, bootswatch@^5.3.8, @hotwired/turbo-rails@^8.0.23, postcss-cli@^12.0.0, sass@^1.101.0, trix@^2.1.19 (+7 more)
+### Community 89 - "package.json"
+Cohesion: 0.09
+Nodes (30): browserslist, dependencies, autoprefixer@^10.5.3, bootstrap@^5.3.8, bootstrap-icons@^1.13.1, bootswatch@^5.3.8, @hotwired/turbo-rails@^8.0.23, @popperjs/core@^2.11.8 (+22 more)
 
-### Community 92 - "Imports"
-Cohesion: 0.20
-Nodes (3): Imports::CsvImporterService Guide, CsvImporterService, Imports::CsvImporterService spec
+### Community 94 - "StatisticPrints::LegendPage"
+Cohesion: 0.11
+Nodes (7): StatisticPrints, StatisticPrints::LegendContent, StatisticPrints, StatisticPrints::LegendPage, StatisticSpiPrints, StatisticSpiPrints::LegendPage, StatisticPrints::ReportPdf spec
 
 ### Community 97 - "Imports"
 Cohesion: 0.14
@@ -738,25 +838,21 @@ Nodes (13): code:ruby (module StatisticSpiPrints), code:ruby (# Pagina "Tipologi
 Cohesion: 0.14
 Nodes (13): Decisioni che *non* sono ovvie dal codice, Decisions that are *not* obvious from the code, Due meccanismi di correzione, strutturalmente simili ma concettualmente diversi, Il bug del 2026-08-04: perché "nessun equivalente esterno" non basta come criterio, L'orchestratore: quale diff va dove, Part 2 — English, Parte 1 — Italiano, Purpose (+5 more)
 
-### Community 106 - "Statistic Spi"
-Cohesion: 0.15
-Nodes (13): browserslist, bootstrap-icons@^1.13.1, @popperjs/core@^2.11.8, @rails/actiontext@^8.1.300, devDependencies, esbuild@^0.28.1, name, packageManager (+5 more)
+### Community 106 - "deploy.yml"
+Cohesion: 0.10
+Nodes (19): aliases, console, dbc, logs, shell, asset_path, builder, arch (+11 more)
 
 ### Community 107 - "Statistic"
 Cohesion: 0.26
 Nodes (13): Legend Destroy Icon (trash bin, red), Comprensori (Territorial Districts) breakdown icon, Stampa Statistiche PDF back cover background art, Stampa Statistiche PDF cover background art (CGIL FVG triangle motif), Friuli Venezia Giulia regional coat of arms (eagle + castle crest), CGIL wordmark logo (red square + CGIL text), Print Report Logo (bar chart + settings gear, blue), Regionale (Regional) breakdown icon (+5 more)
 
 ### Community 108 - "Statistic Spi Prints"
-Cohesion: 0.15
-Nodes (8): StatisticPrints, StatisticSpiPrints::BackCoverPage, StatisticSpiPrints::BarChart, StatisticSpiPrints::CoverPage, StatisticSpiPrints, StatisticSpiPrints, StatisticSpiPrints, StatisticSpiPrints::ZoningDividerPage
-
-### Community 109 - "Statistics"
-Cohesion: 0.31
-Nodes (11): attachment_blocks(), blocks(), blocks_for(), escape(), inline(), inline_node(), link_node(), list_blocks() (+3 more)
+Cohesion: 0.17
+Nodes (6): StatisticSpiPrints, StatisticSpiPrints::BackCoverPage, StatisticSpiPrints, StatisticSpiPrints, StatisticSpiPrints, StatisticSpiPrints::ZoningDividerPage
 
 ### Community 110 - "Statistic Spi Prints"
-Cohesion: 0.22
-Nodes (7): StatisticPrints::PieChart, StatisticSpiPrints::CategoryBarChart, StatisticSpiPrints, StatisticSpiPrints::GroupedCategoryBarChart, StatisticSpiPrints, StatisticSpiPrints, StatisticSpiPrints
+Cohesion: 0.18
+Nodes (7): StatisticPrints, StatisticSpiPrints, StatisticSpiPrints, StatisticSpiPrints, StatisticSpiPrints, StatisticSpiPrints, StatisticSpiPrints
 
 ### Community 114 - "Statistic Prints"
 Cohesion: 0.15
@@ -782,13 +878,13 @@ Nodes (12): code:ruby (module StatisticPrints), code:ruby (module PageLayout), c
 Cohesion: 0.15
 Nodes (12): code:ruby (module StatisticPrints), code:ruby (def initialize(pdf, at:, width:, rows:, label_header: "Grupp), code:ruby (def draw), code:ruby (def header_row = [ @label_header, "% sul totale iscritti" ]), code:ruby (def column_widths), Codice completo, `column_widths`, `cell_style`, `style_header`, `draw` — `bounding_box` come "confine di larghezza", non come trucco per l'allineamento verticale (+4 more)
 
-### Community 120 - "Statistic Spi"
-Cohesion: 0.15
-Nodes (12): `call`, `build_row`, `counts`, `scope` *(privati)*, code:ruby (module Statistics), code:ruby (# Distribuzione degli iscritti per nazionalità (ITALIANA, UE), code:ruby (NAZIONALITA = {), code:ruby (Row = Struct.new(:nazionalita, :count, :percentuale, keyword), code:ruby (def call), Codice completo, Commento di classe (+4 more)
+### Community 120 - "workers"
+Cohesion: 0.21
+Nodes (18): default, dispatchers, workers, development, dispatchers, workers, batch_size, polling_interval (+10 more)
 
 ### Community 121 - "Statistics"
-Cohesion: 0.17
-Nodes (7): bar-chart Stimulus controller, comparison-chart Stimulus controller, pie-chart Stimulus controller, Statistics page (/statistics), statistics/_total_iscritti.html.erb, Statistics::AgeBreakdown, Statistics::TotalMembersComparison::Result
+Cohesion: 0.22
+Nodes (6): bar-chart Stimulus controller, comparison-chart Stimulus controller, pie-chart Stimulus controller, statistics/_total_iscritti.html.erb, Statistics::AgeBreakdown, Statistics::TotalMembersComparison::Result
 
 ### Community 122 - "Statistic Spi Prints"
 Cohesion: 0.15
@@ -806,25 +902,25 @@ Nodes (12): StatisticSpiPrints::LegendPage, StatisticPrints::LegendPage, AsapCon
 Cohesion: 0.17
 Nodes (12): code:ruby (module StatisticSpiPrints), code:ruby (module StatisticSpiPrints), code:ruby (def draw_body), code:ruby (def draw_block(block)), Codice completo, `draw_block`, `draw_list_item`, `draw_quote`, `draw_rule`, `draw_text`, `list_indent`, `draw_body` — l'unica riga che cambia, `initialize`, `draw`, `draw_heading` (+4 more)
 
-### Community 126 - "Statistic Spi Prints"
-Cohesion: 0.18
-Nodes (4): IntegrationFlcUploadForm, IntegrationFlcUploadsController, success?(), IntegrationFlcUploads request spec
+### Community 127 - "index.js"
+Cohesion: 0.21
+Nodes (7): application, colors(), connect(), label(), valueLabelsPlugin(), @hotwired/stimulus@^3.2.2, @hotwired/stimulus
 
 ### Community 128 - "Models"
-Cohesion: 0.23
-Nodes (10): LegendSpi model, LegendSpiPolicy, Italian locale (legend_spi keys), CreateLegendSpis migration, legend_spis table schema, legend_spi FactoryBot factory, LegendSpi model spec, TotalMembersForm model spec (+2 more)
+Cohesion: 0.19
+Nodes (3): LegendSpiPolicy, Italian locale (legend_spi keys), CreateLegendSpis
 
-### Community 130 - "Statistics"
-Cohesion: 0.18
-Nodes (3): count(), ProvvisorieBreakdown, StatisticSpi::ProvvisorieBreakdown spec
+### Community 132 - "misc"
+Cohesion: 0.11
+Nodes (18): misc, add_filter, add_new, ago, bulk_menu_title, chose_all, chosen, clear_all (+10 more)
 
-### Community 135 - "Statistic Spi Prints"
-Cohesion: 0.20
-Nodes (3): CodeGuide guide: Statistics::AgeBreakdown, Statistics::AgeBreakdown spec, AgeBreakdown
+### Community 133 - "ImportSpi"
+Cohesion: 0.16
+Nodes (5): ImportSpi, ImportSpis, ImportSpis::SchemaSyncService, StatisticSpi, StatisticSpi::ZoningPeriodScope
 
-### Community 136 - "Statistic Spi Prints"
-Cohesion: 0.24
-Nodes (3): CodeGuide guide: Statistics::CategoryBreakdown, Statistics::CategoryBreakdown spec, CategoryBreakdown
+### Community 135 - "statistic_spi/age_breakdown.rb"
+Cohesion: 0.22
+Nodes (6): StatisticPrints, StatisticSpi, StatisticSpi::AgeBreakdown::Result, StatisticSpi::AgeBreakdown::Row, StatisticSpiPrints, CodeGuide guide: Statistics::AgeBreakdown
 
 ### Community 137 - "Models"
 Cohesion: 0.18
@@ -882,9 +978,9 @@ Nodes (11): Assenza di `ETICHETTE`, `ProvvisorieTable`, `CHART_HEIGHT_MM = 85` �
 Cohesion: 0.17
 Nodes (11): Azzonamenti (Zoning) — la radice geografica di tutta l'applicazione, Decisioni che *non* sono ovvie dal codice, Decisions that are *not* obvious from the code, La struttura senza tabella di raccordo, Part 2 — English, Parte 1 — Italiano, Perché questa cartella è la più "letta" di tutto il progetto, Purpose (+3 more)
 
-### Community 151 - "Import Spis"
-Cohesion: 0.17
-Nodes (11): code:ruby (class ZoningsController < ApplicationController), code:ruby (def index), code:ruby (def destroy), code:ruby (def zoning_params), Codice completo, `create`, `update`, `destroy` — e perché `destroy` può fallire silenziosamente qui più che altrove, `index`, L'intero controller — CRUD standard sulla radice di tutta la gerarchia geografica (+3 more)
+### Community 151 - "ApplicationHelper"
+Cohesion: 0.16
+Nodes (5): ApplicationHelper, IntegrationFilleaHelper, IntegrationFlcHelper, LegendHelper, ZoningHelper
 
 ### Community 152 - "Fitupe"
 Cohesion: 0.17
@@ -893,10 +989,6 @@ Nodes (10): Analysis of Variance (ANOVA), Box Plot, Chi-Square Test, Pearson Cor
 ### Community 153 - "Statistic Prints"
 Cohesion: 0.17
 Nodes (12): 1. Protezione dall'SQL Injection, 4. Corretta Gestione delle Sessioni e Cookie Sicuri, 5. Strategie di Protezione contro il Cross-Site Request Forgery (CSRF), 8. Monitoraggio e Audit di Sicurezza Continui, Best Practice di Sicurezza Chiave in Ruby on Rails, code:block11 (# Esempio di codice vulnerabile:), code:block12 (# Esempio di codice sicuro:), code:block20 (# Session store predefinito (rischio potenziale):) (+4 more)
-
-### Community 155 - "Statistic Spi Prints"
-Cohesion: 0.22
-Nodes (3): StatisticSpiPrints, StatisticSpiPrints, StatisticSpiPrints::MultipleDelegationsTable
 
 ### Community 156 - "Policies"
 Cohesion: 0.18
@@ -918,25 +1010,21 @@ Nodes (10): StatisticSpiPrints::CategoryPercentageTable, StatisticSpiPrints::Cat
 Cohesion: 0.18
 Nodes (10): code:ruby (module StatisticSpiPrints), code:ruby (# Tabella per la pagina Provvisorie: a differenza di Categor), code:ruby (def header_row = [ "Azzonamento", "totale provvisorie", "% s), code:ruby (def column_widths), Codice completo, `column_widths`, `cell_style` *(privati)*, Commento di classe, `header_row`, `data_row` — lo stesso `% sul totale deleghe` di `CessazioniBreakdown` (+2 more)
 
-### Community 161 - "Integration Filleas"
-Cohesion: 0.20
-Nodes (3): StatisticWithIntegrationsPrints README, StatisticWithIntegrationsPrintsController, StatisticWithIntegrationsPrints request spec
+### Community 162 - "Imports::CsvImporterService"
+Cohesion: 0.17
+Nodes (4): Imports, Imports::CsvImporterService, Imports, Imports::HeaderNormalizer
 
-### Community 162 - "Community 410"
-Cohesion: 0.33
-Nodes (7): connect(), dangerColor(), infoColor(), legendMarginPlugin(), percentageLabelsPlugin(), successColor(), warningColor()
+### Community 164 - "form"
+Cohesion: 0.12
+Nodes (16): form, all_of_the_following_related_items_will_be_deleted, are_you_sure_you_want_to_delete_the_object, basic_info, bulk_delete, cancel, char_length_of, char_length_up_to (+8 more)
 
-### Community 165 - "Models"
-Cohesion: 0.38
-Nodes (9): StatisticPrints::SingleSeriesBarChart, StatisticSpi::AgeBreakdown, StatisticSpi::CessazioniBreakdown, StatisticSpi::MultipleDelegationsBreakdown, StatisticSpiPrints, StatisticSpi::ProvvisorieBreakdown, StatisticSpi::TipologieDelegaBreakdown, StatisticSpi::TotalMembersComparison (+1 more)
+### Community 165 - "statistic_spi/total_members_comparison.rb"
+Cohesion: 0.15
+Nodes (12): StatisticSpi, StatisticSpi::CessazioniBreakdown::Result, StatisticSpi::CessazioniBreakdown::Row, StatisticSpi, StatisticSpi::ProvvisorieBreakdown::Result, StatisticSpi::ProvvisorieBreakdown::Row, StatisticSpi, StatisticSpi::TotalMembersComparison::Result (+4 more)
 
 ### Community 168 - "Models"
-Cohesion: 0.31
-Nodes (10): FlcCorrection#build_row, FlcCorrection#call, FlcCorrection#dato_presente?, FlcCorrection#missing_result, FlcCorrection#province_zonings, FlcCorrection#regional_result, FlcCorrection::Result struct, FlcCorrection::Row struct (+2 more)
-
-### Community 169 - "Statistic Spi"
-Cohesion: 0.31
-Nodes (3): CodeGuide guide: Statistics::EmploymentStatusBreakdown, Statistics::EmploymentStatusBreakdown spec, EmploymentStatusBreakdown
+Cohesion: 0.22
+Nodes (13): FlcCorrection#build_row, FlcCorrection#call, FlcCorrection#dato_presente?, FlcCorrection#missing_result, FlcCorrection#regional_result, FlcCorrection::Result struct, FlcCorrection::Row struct, Import model (+5 more)
 
 ### Community 170 - "Statistic Spi Prints"
 Cohesion: 0.20
@@ -974,25 +1062,13 @@ Nodes (9): Decisioni che *non* sono ovvie dal codice, Decisions that are *not* o
 Cohesion: 0.28
 Nodes (8): Davo Signature Logo (monogram), The Davosky Connection Wordmark Logo, Copyright (c) 2026, Davo Davosky - The Davosky Connection, English, Italiano, CESI CGIL Friuli Venezia Giulia, Davo Davosky / The Davosky Connection
 
-### Community 179 - "Statistics"
-Cohesion: 0.25
-Nodes (9): Main Logo PNG (Asset Pipeline), Main Logo SVG (Asset Pipeline Copy), Navbar Logo (Horizontal Wordmark), Navbar Brand Link, Fitupe Main Logo (PNG), Fitupe Main Logo (SVG), Sigma (Standard Deviation) Symbolism, Fitupe Favicon (public/icon.svg) (+1 more)
-
 ### Community 180 - "Javascript"
-Cohesion: 0.28
-Nodes (7): colors(), connect(), valueLabelsPlugin(), chart.js@^4.5.1, @hotwired/stimulus@^3.2.2, chart.js, @hotwired/stimulus
-
-### Community 183 - "Statistic Prints"
-Cohesion: 0.28
-Nodes (3): CodeGuide guide: Statistics::WorkStatusBreakdown, Statistics::WorkStatusBreakdown spec, WorkStatusBreakdown
+Cohesion: 0.38
+Nodes (5): colors(), connect(), valueLabelsPlugin(), chart.js@^4.5.1, chart.js
 
 ### Community 184 - "Statistics"
 Cohesion: 0.22
 Nodes (8): code:ruby (module Imports), code:ruby (def self.call(header)), code:ruby (.gsub(/[^a-z0-9]+/, "_")), Codice completo, `Imports::HeaderNormalizer`, La classe intera, Perché due `gsub` invece di uno, Sezioni commentate
-
-### Community 185 - "Statistic Prints"
-Cohesion: 0.22
-Nodes (8): Pages README — no-Pundit-policy design rationale, `before_action :authenticate_user!` — l'unica riga di logica dell'intero file, code:ruby (class PagesController < ApplicationController), code:ruby (before_action :authenticate_user!), Codice completo, La classe intera — il controller più piccolo del progetto, e perché non ha bisogno di più di questo, `PagesController`, Sezioni commentate
 
 ### Community 186 - "Community 395"
 Cohesion: 0.22
@@ -1014,13 +1090,13 @@ Nodes (6): Statistics::EmploymentStatusBreakdown, Statistics::MembershipTypeBrea
 Cohesion: 0.22
 Nodes (8): code:ruby (class Zoning < ApplicationRecord), Codice completo, Il doppio `belongs_to`-equivalente su `Import`/`ImportSpi`: `foreign_key` + `inverse_of` esplicito, La gerarchia geografica implicita nel formato di `codice_azzonamento`, Le cinque `has_many :dependent, restrict_with_error` — perché niente `dependent: :destroy`, `regionale?` e `comprensori_di` — le due primitive che tutto il resto del progetto costruisce sopra, Sezioni commentate, `Zoning`
 
-### Community 193 - "Statistics"
-Cohesion: 0.25
-Nodes (3): iscritti(), import(), iscritti()
+### Community 194 - "Statistic Prints"
+Cohesion: 0.23
+Nodes (4): StatisticPrints, StatisticPrints::CategoryGenderNationalityPage, StatisticPrints, StatisticPrints::PageLayout
 
-### Community 198 - "Claude"
-Cohesion: 0.32
-Nodes (3): CodeGuide guide: Statistics::ProvisionalRevocationBreakdown, Statistics::ProvisionalRevocationBreakdown spec, ProvisionalRevocationBreakdown
+### Community 196 - "Statistic Spi Prints"
+Cohesion: 0.20
+Nodes (3): StatisticPrints, StatisticPrints::NumberFormatting, StatisticSpiPrints::CategoryTable
 
 ### Community 199 - "Images"
 Cohesion: 0.25
@@ -1038,13 +1114,13 @@ Nodes (7): code:ruby (module StatisticSpiPrints), code:ruby (class BackCoverPage
 Cohesion: 0.43
 Nodes (8): Approfondimento: bundler-audit, code:block38 (gem install bundler-audit), code:block39 (bundler-audit check --update), code:block40 (# .github/workflows/dependency_audit.yml), code:block41 (# Gemfile:), code:block42 (# config/initializers/secure_headers.rb:), Installazione e Utilizzo, Installazione e Utilizzo
 
-### Community 205 - "Community 410"
-Cohesion: 0.43
-Nodes (4): connect(), percentageLabelsPlugin(), successColor(), warningColor()
+### Community 206 - "models"
+Cohesion: 0.14
+Nodes (14): models, many, one, other, many, one, other, activerecord (+6 more)
 
-### Community 206 - "Community 410"
-Cohesion: 0.43
-Nodes (5): colors(), connect(), dataLabelsPlugin(), formatPercent(), tooltipLabel()
+### Community 207 - "user"
+Cohesion: 0.14
+Nodes (14): user, admin, category, created_at, first_name, gender, last_name, manager (+6 more)
 
 ### Community 208 - "Statisticspiprints"
 Cohesion: 0.29
@@ -1062,9 +1138,9 @@ Nodes (6): code:ruby (class LegendSpisController < ApplicationController), Codic
 Cohesion: 0.29
 Nodes (6): code:ruby (module StatisticPrints), code:ruby (module StatisticPrints), Codice completo, La classe intera, Sezioni commentate, `StatisticPrints::BackCoverPage`
 
-### Community 212 - "Controllers"
-Cohesion: 0.29
-Nodes (6): code:ruby (class StatisticWithIntegrationsPrintsController < Applicatio), Codice completo, Cosa manca deliberatamente: nessun `StatisticSpiPrints` equivalente, L'intero controller — nessuna riga di logica propria di PDF, Sezioni commentate, `StatisticWithIntegrationsPrintsController`
+### Community 212 - "distance_in_words"
+Cohesion: 0.14
+Nodes (14): distance_in_words, half_a_minute, less_than_x_seconds, x_months, x_seconds, x_years, one, other (+6 more)
 
 ### Community 213 - "Statistic With Integrations Prints"
 Cohesion: 0.29
@@ -1078,33 +1154,21 @@ Nodes (7): 7. Autenticazione e Autorizzazione Robuste, code:block29 (# Nel Gemfi
 Cohesion: 0.29
 Nodes (7): resolutions, baseline-browser-mapping, brace-expansion, browserslist, dompurify, nanoid, source-map-js
 
-### Community 216 - "Statistic Prints"
-Cohesion: 0.33
-Nodes (3): ImportSpisController, ImportsController, LegendsController
+### Community 217 - "StatisticPrintsController"
+Cohesion: 0.19
+Nodes (6): StatisticPrintsController, Codice completo, Cosa manca deliberatamente: nessun `StatisticSpiPrints` equivalente, L'intero controller — nessuna riga di logica propria di PDF, Sezioni commentate, `StatisticWithIntegrationsPrintsController`
 
-### Community 217 - "Community 410"
-Cohesion: 0.47
-Nodes (3): colors(), connect(), valueLabelsPlugin()
-
-### Community 218 - "Community 410"
-Cohesion: 0.53
-Nodes (4): connect(), percentageLabelsPlugin(), successColor(), warningColor()
-
-### Community 219 - "Policies"
-Cohesion: 0.33
-Nodes (3): Imports::HeaderNormalizer Guide, HeaderNormalizer, Imports::HeaderNormalizer spec
-
-### Community 220 - "Statistic Spi Prints"
-Cohesion: 0.33
-Nodes (3): StatisticPrints::LegendContent, StatisticSpiPrints, StatisticSpiPrints::LegendPage
+### Community 220 - "StatisticWithIntegrations::FilleaCorrection"
+Cohesion: 0.23
+Nodes (4): StatisticWithIntegrations, StatisticWithIntegrations::FilleaCorrection, StatisticWithIntegrations::FilleaCorrection::Result, StatisticWithIntegrations::FilleaCorrection::Row
 
 ### Community 221 - "Statisticspiprints"
 Cohesion: 0.47
 Nodes (6): Pie chart external labels for small slices, Raw-percentages pie (label_formatter), StatisticPrints::PieChart, StatisticSpiPrints::ProvvisoriePage, StatisticSpi::ProvvisorieBreakdown, StatisticSpiPrints::ProvvisorieTable
 
 ### Community 222 - "Statistic Spi Prints"
-Cohesion: 0.40
-Nodes (6): Brakeman static analysis, bundler-audit dependency audit, secure_headers gem (HSTS, CSP, X-Frame-Options), Continuous security auditing, CI GitHub Actions Workflow, bin/ci Composite Script
+Cohesion: 0.50
+Nodes (5): Brakeman static analysis, bundler-audit dependency audit, secure_headers gem (HSTS, CSP, X-Frame-Options), Continuous security auditing, bin/ci Composite Script
 
 ### Community 223 - "Controllers"
 Cohesion: 0.33
@@ -1119,12 +1183,20 @@ Cohesion: 0.33
 Nodes (5): Avvio del progetto, code:bash (bin/setup   # setup iniziale (dipendenze, database)), Fitupe, Licenza, Stack tecnico
 
 ### Community 226 - "Import Spis"
-Cohesion: 0.33
-Nodes (6): MIT License Text, Italian Administrate Admin Panel Labels, Fitupe README, README License Section, README Setup Commands (bin/setup, bin/dev), README Tech Stack Section
+Cohesion: 0.40
+Nodes (5): MIT License Text, Fitupe README, README License Section, README Setup Commands (bin/setup, bin/dev), README Tech Stack Section
 
 ### Community 227 - "Controllers"
 Cohesion: 0.53
 Nodes (6): scripts, build, build:css, build:css:compile, build:css:prefix, watch:css
+
+### Community 228 - "Statistics::CategoryBreakdown"
+Cohesion: 0.21
+Nodes (3): Statistics, Statistics::CategoryBreakdown, Statistics::CategoryBreakdown::Row
+
+### Community 229 - "admin"
+Cohesion: 0.15
+Nodes (13): flash, home, pagination, error, model_not_found, noaction, object_not_found, successful (+5 more)
 
 ### Community 231 - "Controllers"
 Cohesion: 0.40
@@ -1142,17 +1214,13 @@ Nodes (5): 6. Upload di File Sicuri e Gestione degli Allegati, code:block25 (# A
 Cohesion: 0.40
 Nodes (5): Controller, 🤝 Convenzioni di Codice, Generale, Modelli, Naming
 
-### Community 235 - "Jobs"
-Cohesion: 0.40
-Nodes (5): Import model, IntegrationFillea model, TotalMembersComparison spec, Statistics::NationalityBreakdown, Statistics::TotalMembersComparison (base, non-integrated)
-
 ### Community 236 - "Main Logo"
 Cohesion: 0.67
 Nodes (4): Fitupe Main Logo, "Fitupe" Wordmark, Sigma (σ) Circular Emblem, Blue Swirl / Ribbon Motif
 
-### Community 237 - "Statistic"
-Cohesion: 0.50
-Nodes (4): Nazionalita icon (people + rainbow flag), Genere Per Categoria breakdown (Maschi/Femmine per category), Genere Per Categoria mockup (gender x union category table), Nationality statistic (Nazionalita)
+### Community 238 - "Import"
+Cohesion: 0.21
+Nodes (4): Import, Statistics, Statistics::ZoningPeriodScope, Database Schema
 
 ### Community 241 - "Community 389"
 Cohesion: 0.50
@@ -1174,47 +1242,365 @@ Nodes (3): Provvisorie/Revoche (Provisional/Revocations) breakdown icon, Tipolog
 Cohesion: 1.00
 Nodes (3): Import SinCGIL — README, Import SinCGIL SPI — README, SinCGIL CSV Export
 
-### Community 249 - "Statistic Spi Prints"
+### Community 248 - "Statistics::AnnualProgression"
+Cohesion: 0.21
+Nodes (9): Statistics::AnnualCategoryProgression, Import.categoria_sql (COALESCE(categoria_sindacale, categoria)), Statistics::AnnualProgression, AnnualProgressionForm, statistics/_progression_year.html.erb (reads Row#label), Statistics::MonthlyCategoryProgression, StatisticsController, TotalMembersForm (+1 more)
+
+### Community 249 - "production"
+Cohesion: 0.17
+Nodes (11): database, writing, development, adapter, production, adapter, connects_to, message_retention (+3 more)
+
+### Community 251 - "cache.yml"
+Cohesion: 0.26
+Nodes (11): default, store_options, development, store_options, production, database, store_options, max_size (+3 more)
+
+### Community 257 - "messages"
+Cohesion: 0.17
+Nodes (11): en, errors, messages, already_confirmed, confirmation_period_expired, expired, not_found, not_locked (+3 more)
+
+### Community 258 - "attributes"
+Cohesion: 0.17
+Nodes (12): attributes, errors, import, messages, created_at, updated_at, zoning, zoning_id (+4 more)
+
+### Community 263 - "Statistics::AgeBreakdown"
+Cohesion: 0.24
+Nodes (3): Statistics, Statistics::AgeBreakdown, Statistics::AgeBreakdown::Row
+
+### Community 264 - "Statistics::EmploymentStatusBreakdown"
+Cohesion: 0.25
+Nodes (3): Statistics, Statistics::EmploymentStatusBreakdown, Statistics::EmploymentStatusBreakdown::Row
+
+### Community 265 - "Statistics::WorkStatusBreakdown"
+Cohesion: 0.22
+Nodes (3): Statistics, Statistics::WorkStatusBreakdown, Statistics::WorkStatusBreakdown::Row
+
+### Community 266 - "mailer"
+Cohesion: 0.18
+Nodes (11): subject, mailer, subject, confirmation_instructions, email_changed, password_change, reset_password_instructions, unlock_instructions (+3 more)
+
+### Community 269 - "integration_flc_upload_form"
+Cohesion: 0.18
+Nodes (11): attributes, import_form, import_spi_form, integration_flc_upload_form, zoning_id, zoning_id, file, month (+3 more)
+
+### Community 270 - "PagesController"
+Cohesion: 0.27
+Nodes (6): PagesController, `before_action :authenticate_user!` — l'unica riga di logica dell'intero file, Codice completo, La classe intera — il controller più piccolo del progetto, e perché non ha bisogno di più di questo, `PagesController`, Sezioni commentate
+
+### Community 272 - "spi_comparison_chart_controller.js"
+Cohesion: 0.40
+Nodes (8): connect(), dangerColor(), drawLabels(), infoColor(), legendMarginPlugin(), percentageLabelsPlugin(), successColor(), warningColor()
+
+### Community 274 - "IntegrationFlcs::AnagrafeCsvParser"
+Cohesion: 0.27
+Nodes (3): IntegrationFlcs, IntegrationFlcs::AnagrafeCsvParser, IntegrationFlcs::AnagrafeCsvParser::InvalidFile
+
+### Community 293 - "tipologie_delega_breakdown.rb"
+Cohesion: 0.24
+Nodes (6): StatisticSpiPrints, StatisticSpiPrints, StatisticSpiPrints, StatisticSpi, StatisticSpi::TipologieDelegaBreakdown::Result, StatisticSpi::TipologieDelegaBreakdown::Row
+
+### Community 308 - "Statistics::GenderBreakdown"
+Cohesion: 0.22
+Nodes (3): Statistics, Statistics::GenderBreakdown, Statistics::GenderBreakdown::Row
+
+### Community 309 - "Statistics::NationalityBreakdown"
+Cohesion: 0.22
+Nodes (3): Statistics, Statistics::NationalityBreakdown, Statistics::NationalityBreakdown::Row
+
+### Community 310 - "Statistics::ProvisionalRevocationBreakdown"
+Cohesion: 0.24
+Nodes (3): Statistics, Statistics::ProvisionalRevocationBreakdown, Statistics::ProvisionalRevocationBreakdown::Row
+
+### Community 311 - "failure"
+Cohesion: 0.20
+Nodes (10): failure, already_authenticated, inactive, invalid, last_attempt, locked, not_found_in_database, timeout (+2 more)
+
+### Community 312 - "csv"
+Cohesion: 0.20
+Nodes (10): col_sep, col_sep_help, default_col_sep, encoding_to, encoding_to_help, header_for_association_methods, header_for_root_methods, skip_header (+2 more)
+
+### Community 314 - "Statistics::CategoryCrossBreakdown"
+Cohesion: 0.31
+Nodes (4): Statistics, Statistics::CategoryCrossBreakdown, Statistics::CategoryCrossBreakdown::Cell, Statistics::CategoryCrossBreakdown::Row
+
+### Community 315 - ".call"
+Cohesion: 0.31
+Nodes (3): Statistics, Statistics::DelegationTypeBreakdown, Statistics::DelegationTypeBreakdown::Row
+
+### Community 316 - "Statistics::MembershipTypeBreakdown"
+Cohesion: 0.28
+Nodes (3): Statistics, Statistics::MembershipTypeBreakdown, Statistics::MembershipTypeBreakdown::Row
+
+### Community 317 - "default"
+Cohesion: 0.22
+Nodes (8): default, adapter, encoding, host, max_connections, password, username, production
+
+### Community 318 - "cable"
+Cohesion: 0.22
+Nodes (9): adapter, database, encoding, host, max_connections, migrations_paths, password, username (+1 more)
+
+### Community 320 - "cache"
+Cohesion: 0.22
+Nodes (9): adapter, database, encoding, host, max_connections, migrations_paths, password, username (+1 more)
+
+### Community 321 - "queue"
+Cohesion: 0.22
+Nodes (9): queue, adapter, database, encoding, host, max_connections, migrations_paths, password (+1 more)
+
+### Community 325 - "registrations"
+Cohesion: 0.22
+Nodes (9): registrations, destroyed, signed_up, signed_up_but_inactive, signed_up_but_locked, signed_up_but_unconfirmed, update_needs_confirmation, updated (+1 more)
+
+### Community 327 - "export"
+Cohesion: 0.22
+Nodes (9): export, click_to_reverse_selection, confirmation, display, empty_value_for_associated_objects, fields_from, fields_from_associated, options_for (+1 more)
+
+### Community 329 - "table_headers"
+Cohesion: 0.22
+Nodes (9): table_headers, changes, created_at, item, last_used, message, model_name, records (+1 more)
+
+### Community 333 - "import_spi"
+Cohesion: 0.22
+Nodes (9): import_spi, anno_di_riferimento, azzonamento_di_riferimento, created_at, mese_di_riferimento, rata, updated_at, zoning (+1 more)
+
+### Community 339 - "multiple_delegations_breakdown.rb"
+Cohesion: 0.25
+Nodes (5): StatisticSpi, StatisticSpi::MultipleDelegationsBreakdown::Result, StatisticSpi::MultipleDelegationsBreakdown::Row, StatisticSpiPrints, StatisticSpiPrints
+
+### Community 341 - "Sezioni commentate"
+Cohesion: 0.25
+Nodes (7): `call`, `build_row`, `counts`, `scope` *(privati)*, Codice completo, Commento di classe, `NAZIONALITA` (costante), `Row` (Struct), Sezioni commentate, `Statistics::NationalityBreakdown`
+
+### Community 342 - "development"
+Cohesion: 0.25
+Nodes (8): development, adapter, database, encoding, host, max_connections, password, username
+
+### Community 344 - "primary"
+Cohesion: 0.25
+Nodes (8): adapter, database, encoding, host, max_connections, password, username, primary
+
+### Community 359 - "test"
+Cohesion: 0.25
+Nodes (8): test, adapter, database, encoding, host, max_connections, password, username
+
+### Community 362 - "devise"
+Cohesion: 0.25
+Nodes (8): omniauth_callbacks, unlocks, devise, failure, success, send_instructions, send_paranoid_instructions, unlocked
+
+### Community 363 - "it"
+Cohesion: 0.25
+Nodes (7): last_word_connector, two_words_connector, words_connector, it, datetime, support, array
+
+### Community 364 - "integration_flc"
+Cohesion: 0.25
+Nodes (8): integration_flc, created_at, month, subscribers_af, updated_at, year, zoning, zoning_id
+
+### Community 365 - "legend"
+Cohesion: 0.25
+Nodes (8): legend, created_at, description, month, updated_at, year, zoning, zoning_id
+
+### Community 366 - "legend_spi"
+Cohesion: 0.25
+Nodes (8): legend_spi, created_at, description, month, updated_at, year, zoning, zoning_id
+
+### Community 367 - "formats"
+Cohesion: 0.32
+Nodes (8): formats, default, long, short, time, am, formats, pm
+
+### Community 368 - "env"
+Cohesion: 0.25
+Nodes (8): env, runs-on, services, DATABASE_HOST, DATABASE_PASSWORD, DATABASE_USER, RAILS_ENV, ci
+
+### Community 369 - "steps"
+Cohesion: 0.25
+Nodes (8): steps, name, run, uses, with, bundler-cache, cache, node-version
+
+### Community 372 - "comparison_chart_controller.js"
+Cohesion: 0.52
+Nodes (5): connect(), dangerColor(), percentageLabelsPlugin(), successColor(), warningColor()
+
+### Community 373 - "pie_chart_controller.js"
+Cohesion: 0.52
+Nodes (5): colors(), connect(), dataLabelsPlugin(), formatPercent(), tooltipLabel()
+
+### Community 380 - "export"
+Cohesion: 0.29
+Nodes (7): export, breadcrumb, bulk_link, done, link, menu, title
+
+### Community 381 - "actions"
+Cohesion: 0.29
+Nodes (7): show, show_in_app, actions, breadcrumb, menu, menu, title
+
+### Community 382 - "integration_fillea"
+Cohesion: 0.29
+Nodes (7): integration_fillea, created_at, subscribers_ce, updated_at, year, zoning, zoning_id
+
+### Community 383 - "zoning"
+Cohesion: 0.29
+Nodes (7): zoning, codice_azzonamento, created_at, descrizione_azzonamento, import_spis, imports, updated_at
+
+### Community 384 - "prompts"
+Cohesion: 0.29
+Nodes (7): prompts, day, hour, minute, month, second, year
+
+### Community 385 - "submit"
+Cohesion: 0.29
+Nodes (7): select, submit, helpers, prompt, create, submit, update
+
+### Community 386 - "local"
+Cohesion: 0.29
+Nodes (6): local, root, service, test, root, service
+
+### Community 387 - "ci.yml"
+Cohesion: 0.29
+Nodes (6): jobs, name, on, pull_request, push, branches
+
+### Community 388 - "postgres"
+Cohesion: 0.29
+Nodes (7): POSTGRES_PASSWORD, POSTGRES_USER, env, image, options, ports, postgres
+
+### Community 390 - "totals_page.rb"
+Cohesion: 0.33
+Nodes (3): StatisticPrints, StatisticSpiPrints, StatisticSpiPrints
+
+### Community 392 - "Statistics page (/statistics)"
+Cohesion: 0.33
+Nodes (3): Import model (SinCGIL rows), Statistics page (/statistics), Statistics::ZoningPeriodScope
+
+### Community 393 - "passwords"
+Cohesion: 0.33
+Nodes (6): passwords, no_token, send_instructions, send_paranoid_instructions, updated, updated_not_active
+
+### Community 394 - "delete"
+Cohesion: 0.33
+Nodes (6): delete, breadcrumb, done, link, menu, title
+
+### Community 395 - "edit"
+Cohesion: 0.33
+Nodes (6): edit, breadcrumb, done, link, menu, title
+
+### Community 396 - "new"
+Cohesion: 0.33
+Nodes (6): new, breadcrumb, done, link, menu, title
+
+### Community 398 - "date"
+Cohesion: 0.33
+Nodes (6): abbr_day_names, abbr_month_names, day_names, month_names, order, date
+
+### Community 401 - "statistics/total_members_comparison.rb"
+Cohesion: 0.40
+Nodes (3): Statistics, Statistics::TotalMembersComparison::Result, Statistics::TotalMembersComparison::Row
+
+### Community 402 - "bulk_delete"
+Cohesion: 0.40
+Nodes (5): bulk_delete, breadcrumb, bulk_link, menu, title
+
+### Community 403 - "clear_solid_queue_finished_jobs"
+Cohesion: 0.40
+Nodes (4): command, schedule, production, clear_solid_queue_finished_jobs
+
+### Community 433 - "confirmations"
+Cohesion: 0.50
+Nodes (4): confirmed, send_instructions, send_paranoid_instructions, confirmations
+
+### Community 434 - "sessions"
+Cohesion: 0.50
+Nodes (4): sessions, already_signed_out, signed_in, signed_out
+
+### Community 435 - "dashboard"
+Cohesion: 0.50
+Nodes (4): dashboard, breadcrumb, menu, title
+
+### Community 436 - "history_index"
+Cohesion: 0.50
+Nodes (4): history_index, breadcrumb, menu, title
+
+### Community 437 - "history_show"
+Cohesion: 0.50
+Nodes (4): history_show, breadcrumb, menu, title
+
+### Community 438 - "index"
+Cohesion: 0.50
+Nodes (4): index, breadcrumb, menu, title
+
+### Community 439 - "integration_fillea"
+Cohesion: 0.50
+Nodes (4): many, one, other, integration_fillea
+
+### Community 441 - "integration_flc"
+Cohesion: 0.50
+Nodes (4): many, one, other, integration_flc
+
+### Community 442 - "legend"
+Cohesion: 0.50
+Nodes (4): many, one, other, legend
+
+### Community 443 - "user"
+Cohesion: 0.50
+Nodes (4): user, many, one, other
+
+### Community 444 - "zoning"
+Cohesion: 0.50
+Nodes (4): zoning, many, one, other
+
+### Community 459 - "about_x_hours"
 Cohesion: 0.67
-Nodes (3): Italian Devise Translations, Italian ActiveRecord Labels for User Model, Italian Validation Error Messages
+Nodes (3): one, other, about_x_hours
+
+### Community 460 - "about_x_months"
+Cohesion: 0.67
+Nodes (3): one, other, about_x_months
+
+### Community 461 - "about_x_years"
+Cohesion: 0.67
+Nodes (3): one, other, about_x_years
+
+### Community 462 - "almost_x_years"
+Cohesion: 0.67
+Nodes (3): one, other, almost_x_years
+
+### Community 463 - "less_than_x_minutes"
+Cohesion: 0.67
+Nodes (3): less_than_x_minutes, one, other
+
+### Community 464 - "over_x_years"
+Cohesion: 0.67
+Nodes (3): over_x_years, one, other
+
+### Community 465 - "x_days"
+Cohesion: 0.67
+Nodes (3): x_days, one, other
+
+### Community 466 - "x_minutes"
+Cohesion: 0.67
+Nodes (3): x_minutes, one, other
 
 ## Ambiguous Edges - Review These
-- `IntegrationFilleaDashboard` → `IntegrationFilleaHelper`  [AMBIGUOUS]
-  app/helpers/integration_fillea_helper.rb · relation: conceptually_related_to
-- `ZoningDashboard` → `ZoningHelper`  [AMBIGUOUS]
-  app/helpers/zoning_helper.rb · relation: conceptually_related_to
-- `LegendDashboard` → `LegendHelper`  [AMBIGUOUS]
-  app/helpers/legend_helper.rb · relation: conceptually_related_to
-- `IntegrationFlcDashboard` → `IntegrationFlcHelper`  [AMBIGUOUS]
-  app/helpers/integration_flc_helper.rb · relation: conceptually_related_to
-- `CreateActiveStorageTables` → `Import`  [AMBIGUOUS]
-  db/migrate/20260729073539_create_active_storage_tables.active_storage.rb · relation: conceptually_related_to
 - `StatisticWithIntegrations::FlcCorrection` → `Month mapping for FLC data (lookup_month/lookup_year)`  [AMBIGUOUS]
   CodeGuide/StatisticWithIntegrations/flc_correction.md · relation: implements
 
 ## Knowledge Gaps
-- **249 isolated node(s):** `Rubocop Rails Omakase Style`, `FITUPE.md Naming & Logo Document`, `Analysis of Variance (ANOVA)`, `P-value Hypothesis Testing`, `Chi-Square Test` (+244 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 1737 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **255 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **247 isolated node(s):** `README Setup Commands (bin/setup, bin/dev)`, `README Tech Stack Section`, `MIT License Text`, `Count/% column pairs with colspan headers, primary blue 158CBA and vertical group separators`, `Row Hash contract (label/count_precedente/count_anno/diff/diff_percent)` (+242 more)
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 2058 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **324 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `Zoning` connect `Statistic Spi Prints` to `Integration Filleas`, `Statistic Spi Prints`, `Statistic Spi Prints`, `Statistics`, `Policies`, `Statistic Prints`, `Provvisorie`, `Changelog`, `Controllers`, `Statistic Prints`, `Statistic Spi Prints`, `Statistics`, `Policies`, `Statistic Spi Prints`, `Statistic`, `Statistic Spi Prints`?**
-  _High betweenness centrality (0.088) - this node is a cross-community bridge._
-- **Are the 3 inferred relationships involving `Zoning` (e.g. with `ZoningPolicy` and `CreateZonings`) actually correct?**
-  _`Zoning` has 3 INFERRED edges - model-reasoned connections that need verification._
-- **What connects `Rubocop Rails Omakase Style`, `FITUPE.md Naming & Logo Document`, `Analysis of Variance (ANOVA)` to the rest of the system?**
-  _249 weakly-connected nodes found - possible documentation gaps or missing edges._
+- **Why does `Import` connect `Import` to `Statistics`, `Imports::CsvImporterService`, `RSpec Rails Helper Config`, `Imports::SchemaSyncService`, `Statistics::CategoryBreakdown`, `Statistics::EmploymentStatusBreakdown`, `users.rb`, `it`, `Zoning`, `ApplicationRecord`, `ImportsController`, `IntegrationFlcs::ComparisonService`?**
+  _High betweenness centrality (0.096) - this node is a cross-community bridge._
+- **Are the 2 inferred relationships involving `Zoning` (e.g. with ``create`, `update`, `destroy` — e perché `destroy` può fallire silenziosamente qui più che altrove` and `L'intero controller — CRUD standard sulla radice di tutta la gerarchia geografica`) actually correct?**
+  _`Zoning` has 2 INFERRED edges - model-reasoned connections that need verification._
+- **What connects `README Setup Commands (bin/setup, bin/dev)`, `README Tech Stack Section`, `MIT License Text` to the rest of the system?**
+  _247 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Statisticprints` be split into smaller, more focused modules?**
   _Cohesion score 0.06219918548685672 - nodes in this community are weakly interconnected._
-- **Why does `TotalMembersForm` connect `Statistics` to `Models`, `Integration Filleas`, `Statistic Spi Prints`, `Models`, `Statistic Spi Prints`, `Provvisorie`, `Statistic Spi Prints`, `Statistic Prints`?**
-  _High betweenness centrality (0.061) - this node is a cross-community bridge._
+- **Why does `it` connect `it` to `submit`, `format`, `admin`, `integration_flc_upload_form`, `models`, `date`, `Import`, `messages`, `formats`?**
+  _High betweenness centrality (0.093) - this node is a cross-community bridge._
+- **Are the 5 inferred relationships involving `Statistics::TotalMembersComparison` (e.g. with `Service objects pattern (NomeServizio.call(params))` and `Statistics page (/statistics)`) actually correct?**
+  _`Statistics::TotalMembersComparison` has 5 INFERRED edges - model-reasoned connections that need verification._
 
 ### Low-confidence Hints
 _AMBIGUOUS edges — the extractor was unsure. Verify before acting on these._
 
-- **What is the exact relationship between `IntegrationFilleaDashboard` and `IntegrationFilleaHelper`?**
-  _Edge tagged AMBIGUOUS (relation: conceptually_related_to) - confidence is low._
-- **What is the exact relationship between `ZoningDashboard` and `ZoningHelper`?**
-  _Edge tagged AMBIGUOUS (relation: conceptually_related_to) - confidence is low._
+- **What is the exact relationship between `StatisticWithIntegrations::FlcCorrection` and `Month mapping for FLC data (lookup_month/lookup_year)`?**
+  _Edge tagged AMBIGUOUS (relation: implements) - confidence is low._

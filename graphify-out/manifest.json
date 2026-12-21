@@ -324,10 +324,10 @@
     "semantic_hash": "fdc569b4ece1976235b64757aef6f0a0"
   },
   "CLAUDE.md": {
-    "mtime": 1797845159.616995,
-    "seen": 1797845526.9370847,
-    "ast_hash": "768c584969281c01715a7556acac594e",
-    "semantic_hash": "768c584969281c01715a7556acac594e"
+    "mtime": 1797848980.964341,
+    "seen": 1797848996.2937098,
+    "ast_hash": "8ca27a204e45299fab2277414019c7d0",
+    "semantic_hash": ""
   },
   "FITUPE.md": {
     "mtime": 1784122748.0553374,
@@ -2992,6 +2992,12 @@
     "seen": 1797845526.9368415,
     "ast_hash": "97677fdd858c797443968d52e6118f09",
     "semantic_hash": "97677fdd858c797443968d52e6118f09"
+  },
+  "CodeGuide/Deploy/aggiornamento_ruby_4_0_10.md": {
+    "mtime": 1797848693.526788,
+    "seen": 1797848996.2937117,
+    "ast_hash": "ce04db5a7e7cc1cafab518176fe875cf",
+    "semantic_hash": ""
   },
   "yarn.lock": {
     "mtime": 1797847460.0971785,
