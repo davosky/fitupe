@@ -82,13 +82,13 @@ Ad ogni chiusura sessione effetua un ```/handoff:save```.
 ## 🏗️ Stack Tecnico
 
 ```
-Ruby:        >= 4.0.1
+Ruby:        >= 4.0.10
 Rails:       >= 8.1.3
 Database:    PostgreSQL
 Frontend:    Hotwire (Turbo + Stimulus)
 CSS:         Bootstrap >= 5.3.8 (https://getbootstrap.com/docs/5.3/getting-started/introduction/) + Bootswatch Styles (https://bootswatch.com/)
 Testing:     RSpec + FactoryBot + Capybara
-Deploy:      Alma Linux + Apache + Phusion Passenger Community Edition (https://www.phusionpassenger.com/docs/tutorials/what_is_passenger/)
+Deploy:      Debian 13 + Apache + Phusion Passenger Community Edition (https://www.phusionpassenger.com/docs/tutorials/what_is_passenger/)
 ```
 
 ---
