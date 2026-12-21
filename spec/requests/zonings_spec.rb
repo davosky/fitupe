@@ -38,7 +38,7 @@ RSpec.describe "Zonings", type: :request do
         post zonings_path, params: { zoning: { codice_azzonamento: "", descrizione_azzonamento: "" } }
       }.not_to change(Zoning, :count)
 
-      expect(response).to have_http_status(:unprocessable_entity)
+      expect(response).to have_http_status(:unprocessable_content)
     end
   end
 

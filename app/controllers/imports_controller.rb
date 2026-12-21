@@ -48,13 +48,13 @@ class ImportsController < ApplicationController
   end
 
   def render_form_errors
-    render :new, status: :unprocessable_entity
+    render :new, status: :unprocessable_content
   end
 
   def render_conflict
     @conflict = true
     @import_form.resolved_path # persists the upload so it survives the confirmation round-trip
-    render :new, status: :unprocessable_entity
+    render :new, status: :unprocessable_content
   end
 
   def cancel_import

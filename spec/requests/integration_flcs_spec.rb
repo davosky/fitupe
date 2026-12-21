@@ -40,7 +40,7 @@ RSpec.describe "IntegrationFlcs", type: :request do
         post integration_flcs_path, params: { integration_flc: { year: "", month: "", subscribers_af: nil } }
       }.not_to change(IntegrationFlc, :count)
 
-      expect(response).to have_http_status(:unprocessable_entity)
+      expect(response).to have_http_status(:unprocessable_content)
     end
   end
 

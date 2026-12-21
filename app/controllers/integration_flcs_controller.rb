@@ -23,7 +23,7 @@ class IntegrationFlcsController < ApplicationController
     if @integration_flc.save
       redirect_to integration_flcs_path, notice: "Integrazione FLC creata con successo."
     else
-      render :new, status: :unprocessable_entity
+      render :new, status: :unprocessable_content
     end
   end
 
@@ -34,7 +34,7 @@ class IntegrationFlcsController < ApplicationController
     if @integration_flc.update(integration_flc_params)
       redirect_to integration_flcs_path, notice: "Integrazione FLC aggiornata con successo."
     else
-      render :edit, status: :unprocessable_entity
+      render :edit, status: :unprocessable_content
     end
   end
 

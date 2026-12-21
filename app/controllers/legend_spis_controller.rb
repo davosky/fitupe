@@ -23,7 +23,7 @@ class LegendSpisController < ApplicationController
     if @legend_spi.save
       redirect_to legend_spis_path, notice: "Legenda SPI creata con successo."
     else
-      render :new, status: :unprocessable_entity
+      render :new, status: :unprocessable_content
     end
   end
 
@@ -34,7 +34,7 @@ class LegendSpisController < ApplicationController
     if @legend_spi.update(legend_spi_params)
       redirect_to legend_spis_path, notice: "Legenda SPI aggiornata con successo."
     else
-      render :edit, status: :unprocessable_entity
+      render :edit, status: :unprocessable_content
     end
   end
 

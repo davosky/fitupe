@@ -22,7 +22,7 @@ class ZoningsController < ApplicationController
     if @zoning.save
       redirect_to zonings_path, notice: "Azzonamento creato con successo."
     else
-      render :new, status: :unprocessable_entity
+      render :new, status: :unprocessable_content
     end
   end
 
@@ -33,7 +33,7 @@ class ZoningsController < ApplicationController
     if @zoning.update(zoning_params)
       redirect_to zonings_path, notice: "Azzonamento aggiornato con successo."
     else
-      render :edit, status: :unprocessable_entity
+      render :edit, status: :unprocessable_content
     end
   end
 

@@ -23,7 +23,7 @@ class LegendsController < ApplicationController
     if @legend.save
       redirect_to legends_path, notice: "Legenda creata con successo."
     else
-      render :new, status: :unprocessable_entity
+      render :new, status: :unprocessable_content
     end
   end
 
@@ -34,7 +34,7 @@ class LegendsController < ApplicationController
     if @legend.update(legend_params)
       redirect_to legends_path, notice: "Legenda aggiornata con successo."
     else
-      render :edit, status: :unprocessable_entity
+      render :edit, status: :unprocessable_content
     end
   end
 

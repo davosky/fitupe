@@ -23,7 +23,7 @@ class IntegrationFilleasController < ApplicationController
     if @integration_fillea.save
       redirect_to integration_filleas_path, notice: "Integrazione FILLEA creata con successo."
     else
-      render :new, status: :unprocessable_entity
+      render :new, status: :unprocessable_content
     end
   end
 
@@ -34,7 +34,7 @@ class IntegrationFilleasController < ApplicationController
     if @integration_fillea.update(integration_fillea_params)
       redirect_to integration_filleas_path, notice: "Integrazione FILLEA aggiornata con successo."
     else
-      render :edit, status: :unprocessable_entity
+      render :edit, status: :unprocessable_content
     end
   end
 

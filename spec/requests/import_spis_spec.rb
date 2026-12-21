@@ -51,7 +51,7 @@ RSpec.describe "ImportSpis", type: :request do
 
     it "mostra gli errori con dati non validi" do
       post import_spis_path, params: { import_spi_form: { zoning_id: "", anno: "", mese: "" } }
-      expect(response).to have_http_status(:unprocessable_entity)
+      expect(response).to have_http_status(:unprocessable_content)
     end
 
     it "accoda il job di importazione con dati validi e reindirizza alla pagina di avanzamento" do
@@ -72,7 +72,7 @@ RSpec.describe "ImportSpis", type: :request do
 
       it "chiede conferma senza accodare alcun job, e persiste il file caricato" do
         expect { post import_spis_path, params: valid_params }.not_to have_enqueued_job(ImportSpiCsvJob)
-        expect(response).to have_http_status(:unprocessable_entity)
+        expect(response).to have_http_status(:unprocessable_content)
         expect(response.body).to include("Esiste già un'importazione")
 
         stored_path = stored_path_from(response.body)

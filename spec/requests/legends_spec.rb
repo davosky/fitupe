@@ -40,7 +40,7 @@ RSpec.describe "Legends", type: :request do
         post legends_path, params: { legend: { year: "", month: "", description: "" } }
       }.not_to change(Legend, :count)
 
-      expect(response).to have_http_status(:unprocessable_entity)
+      expect(response).to have_http_status(:unprocessable_content)
     end
   end
 

@@ -40,7 +40,7 @@ RSpec.describe "IntegrationFilleas", type: :request do
         post integration_filleas_path, params: { integration_fillea: { year: "", subscribers_ce: nil } }
       }.not_to change(IntegrationFillea, :count)
 
-      expect(response).to have_http_status(:unprocessable_entity)
+      expect(response).to have_http_status(:unprocessable_content)
     end
   end
 

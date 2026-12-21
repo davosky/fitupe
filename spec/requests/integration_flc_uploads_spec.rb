@@ -56,7 +56,7 @@ RSpec.describe "IntegrationFlcUploads", type: :request do
         }
       }.not_to change(IntegrationFlc, :count)
 
-      expect(response).to have_http_status(:unprocessable_entity)
+      expect(response).to have_http_status(:unprocessable_content)
     end
 
     it "non crea l'integrazione con dati del form non validi" do
@@ -66,7 +66,7 @@ RSpec.describe "IntegrationFlcUploads", type: :request do
         post integration_flc_uploads_path, params: { integration_flc_upload_form: { year: "", month: "" } }
       }.not_to change(IntegrationFlc, :count)
 
-      expect(response).to have_http_status(:unprocessable_entity)
+      expect(response).to have_http_status(:unprocessable_content)
     end
   end
 end
