@@ -1,9 +1,9 @@
 {
   "package.json": {
     "mtime": 1797847843.5162144,
-    "seen": 1797848097.631584,
+    "seen": 1797849336.6168427,
     "ast_hash": "3a8fb42735eae1ddd66cec8e7b89f0da",
-    "semantic_hash": ""
+    "semantic_hash": "3a8fb42735eae1ddd66cec8e7b89f0da"
   },
   "config/boot.rb": {
     "mtime": 1784113604.078545,
@@ -325,9 +325,9 @@
   },
   "CLAUDE.md": {
     "mtime": 1797848980.964341,
-    "seen": 1797848996.2937098,
+    "seen": 1797849336.6169336,
     "ast_hash": "8ca27a204e45299fab2277414019c7d0",
-    "semantic_hash": ""
+    "semantic_hash": "8ca27a204e45299fab2277414019c7d0"
   },
   "FITUPE.md": {
     "mtime": 1784122748.0553374,
@@ -505,15 +505,15 @@
   },
   "spec/requests/imports_spec.rb": {
     "mtime": 1797847843.5093305,
-    "seen": 1797848097.6316218,
+    "seen": 1797849336.6168723,
     "ast_hash": "8c72c49b407be837964588e51c2cdec9",
-    "semantic_hash": ""
+    "semantic_hash": "8c72c49b407be837964588e51c2cdec9"
   },
   "spec/requests/zonings_spec.rb": {
     "mtime": 1797847843.5093865,
-    "seen": 1797848097.6317642,
+    "seen": 1797849336.6168823,
     "ast_hash": "7252bff03f5fbd98835b1b7103d556ad",
-    "semantic_hash": ""
+    "semantic_hash": "7252bff03f5fbd98835b1b7103d556ad"
   },
   "spec/policies/import_policy_spec.rb": {
     "mtime": 1784199776.150466,
@@ -631,15 +631,15 @@
   },
   "app/controllers/imports_controller.rb": {
     "mtime": 1797847843.5088952,
-    "seen": 1797848097.631401,
+    "seen": 1797849336.6166506,
     "ast_hash": "5b6816f9bd32a446f45584c1ad6458b2",
-    "semantic_hash": ""
+    "semantic_hash": "5b6816f9bd32a446f45584c1ad6458b2"
   },
   "app/controllers/zonings_controller.rb": {
     "mtime": 1797847843.5090737,
-    "seen": 1797848097.6314142,
+    "seen": 1797849336.6166637,
     "ast_hash": "d440142f63d2437e1359ad43b26fba79",
-    "semantic_hash": ""
+    "semantic_hash": "d440142f63d2437e1359ad43b26fba79"
   },
   "app/controllers/admin/imports_controller.rb": {
     "mtime": 1784199283.407059,
@@ -751,9 +751,9 @@
   },
   "spec/requests/integration_filleas_spec.rb": {
     "mtime": 1797847843.5095518,
-    "seen": 1797848097.631623,
+    "seen": 1797849336.6168733,
     "ast_hash": "cbed178102996d8ed5e1ec3f9d3056e9",
-    "semantic_hash": ""
+    "semantic_hash": "cbed178102996d8ed5e1ec3f9d3056e9"
   },
   "spec/policies/integration_fillea_policy_spec.rb": {
     "mtime": 1784454973.1674504,
@@ -793,9 +793,9 @@
   },
   "app/controllers/integration_filleas_controller.rb": {
     "mtime": 1797847843.508824,
-    "seen": 1797848097.6314023,
+    "seen": 1797849336.6166515,
     "ast_hash": "564ce28cf617255aafef4d1c5caefd83",
-    "semantic_hash": ""
+    "semantic_hash": "564ce28cf617255aafef4d1c5caefd83"
   },
   "app/controllers/admin/integration_filleas_controller.rb": {
     "mtime": 1784454804.146709,
@@ -853,9 +853,9 @@
   },
   "spec/requests/integration_flcs_spec.rb": {
     "mtime": 1797847843.5096047,
-    "seen": 1797848097.6316252,
+    "seen": 1797849336.6168752,
     "ast_hash": "f64ab4a958ff00444384dfcf0fe2a41b",
-    "semantic_hash": ""
+    "semantic_hash": "f64ab4a958ff00444384dfcf0fe2a41b"
   },
   "spec/policies/integration_flc_policy_spec.rb": {
     "mtime": 1784537506.7448366,
@@ -895,9 +895,9 @@
   },
   "app/controllers/integration_flcs_controller.rb": {
     "mtime": 1797847843.509193,
-    "seen": 1797848097.6314037,
+    "seen": 1797849336.6166537,
     "ast_hash": "24ee5e3d0610fc18fbd6c10a0a2b0a7d",
-    "semantic_hash": ""
+    "semantic_hash": "24ee5e3d0610fc18fbd6c10a0a2b0a7d"
   },
   "app/controllers/admin/integration_flcs_controller.rb": {
     "mtime": 1784537367.236716,
@@ -949,9 +949,9 @@
   },
   "spec/requests/integration_flc_uploads_spec.rb": {
     "mtime": 1797847843.5094454,
-    "seen": 1797848097.6316242,
+    "seen": 1797849336.6168742,
     "ast_hash": "f4a960bbcdf336bdc79711e91e55e68c",
-    "semantic_hash": ""
+    "semantic_hash": "f4a960bbcdf336bdc79711e91e55e68c"
   },
   "spec/services/integration_flcs/comparison_service_spec.rb": {
     "mtime": 1784549722.008801,
@@ -991,9 +991,9 @@
   },
   "app/controllers/integration_flc_uploads_controller.rb": {
     "mtime": 1797847843.5087245,
-    "seen": 1797848097.631403,
+    "seen": 1797849336.6166527,
     "ast_hash": "736720299aa509bd9126441c7d622771",
-    "semantic_hash": ""
+    "semantic_hash": "736720299aa509bd9126441c7d622771"
   },
   "db/migrate/20260720121416_add_categoria_to_imports.rb": {
     "mtime": 1784549667.5911758,
@@ -1164,10 +1164,10 @@
     "semantic_hash": "615974339634388136e74c43ec0e1788"
   },
   "CHANGELOG.md": {
-    "mtime": 1791216172.5710213,
-    "seen": 1797845526.9370837,
-    "ast_hash": "7f64f421b4c31a935cba62ac3bfebafc",
-    "semantic_hash": "7f64f421b4c31a935cba62ac3bfebafc"
+    "mtime": 1797849042.8689482,
+    "seen": 1797849336.6169326,
+    "ast_hash": "128f45b494cd82b275fbe0b7d8aaff8e",
+    "semantic_hash": "128f45b494cd82b275fbe0b7d8aaff8e"
   },
   "spec/services/statistics/delegation_type_breakdown_spec.rb": {
     "mtime": 1784879368.1941233,
@@ -1477,9 +1477,9 @@
   },
   "spec/requests/legends_spec.rb": {
     "mtime": 1797847843.5094984,
-    "seen": 1797848097.631756,
+    "seen": 1797849336.616877,
     "ast_hash": "75aa5a8cbcd860e0a79ad5affb419dee",
-    "semantic_hash": ""
+    "semantic_hash": "75aa5a8cbcd860e0a79ad5affb419dee"
   },
   "spec/policies/legend_policy_spec.rb": {
     "mtime": 1785311167.4372902,
@@ -1543,9 +1543,9 @@
   },
   "app/controllers/legends_controller.rb": {
     "mtime": 1797847843.5091333,
-    "seen": 1797848097.6314056,
+    "seen": 1797849336.6166558,
     "ast_hash": "88ecad0e799544d040bc18b77df7de02",
-    "semantic_hash": ""
+    "semantic_hash": "88ecad0e799544d040bc18b77df7de02"
   },
   "app/controllers/admin/legends_controller.rb": {
     "mtime": 1785310711.0136075,
@@ -1771,9 +1771,9 @@
   },
   "spec/requests/import_spis_spec.rb": {
     "mtime": 1797847843.509676,
-    "seen": 1797848097.6316211,
+    "seen": 1797849336.616871,
     "ast_hash": "f82471c7e5e692276a68368c5c4da8b0",
-    "semantic_hash": ""
+    "semantic_hash": "f82471c7e5e692276a68368c5c4da8b0"
   },
   "spec/policies/import_spi_policy_spec.rb": {
     "mtime": 1785741452.7353945,
@@ -1843,9 +1843,9 @@
   },
   "app/controllers/import_spis_controller.rb": {
     "mtime": 1797847843.5090177,
-    "seen": 1797848097.6313994,
+    "seen": 1797849336.616649,
     "ast_hash": "47afd50e2b5e13d5ed743a05e2e31a1a",
-    "semantic_hash": ""
+    "semantic_hash": "47afd50e2b5e13d5ed743a05e2e31a1a"
   },
   "app/controllers/admin/import_spis_controller.rb": {
     "mtime": 1785741313.204056,
@@ -2017,9 +2017,9 @@
   },
   "spec/requests/legend_spis_spec.rb": {
     "mtime": 1797847843.5092542,
-    "seen": 1797848097.631626,
+    "seen": 1797849336.6168761,
     "ast_hash": "f247ad95f3b1524fb4529b9e6a374d82",
-    "semantic_hash": ""
+    "semantic_hash": "f247ad95f3b1524fb4529b9e6a374d82"
   },
   "spec/policies/legend_spi_policy_spec.rb": {
     "mtime": 1786034839.2685506,
@@ -2059,9 +2059,9 @@
   },
   "app/controllers/legend_spis_controller.rb": {
     "mtime": 1797847843.5089574,
-    "seen": 1797848097.6314046,
+    "seen": 1797849336.6166549,
     "ast_hash": "be914852ec636e032f5413ad5aa8a090",
-    "semantic_hash": ""
+    "semantic_hash": "be914852ec636e032f5413ad5aa8a090"
   },
   "app/controllers/admin/legend_spis_controller.rb": {
     "mtime": 1786034710.0409408,
@@ -2995,14 +2995,8 @@
   },
   "CodeGuide/Deploy/aggiornamento_ruby_4_0_10.md": {
     "mtime": 1797848693.526788,
-    "seen": 1797848996.2937117,
+    "seen": 1797849336.6169345,
     "ast_hash": "ce04db5a7e7cc1cafab518176fe875cf",
-    "semantic_hash": ""
-  },
-  "yarn.lock": {
-    "mtime": 1797847460.0971785,
-    "seen": 1797848097.6319768,
-    "ast_hash": "0824d8f7e5e2dd2c3f67c00baf6920d5",
-    "semantic_hash": ""
+    "semantic_hash": "ce04db5a7e7cc1cafab518176fe875cf"
   }
 }
