@@ -1,5 +1,82 @@
 # CLAUDE.md — Guida per Claude Code
 
+## ATTENZIONE!
+
+### Regole
+
+- Non uscire mai da questa cartella durante la sessione.
+- Se ti servono file esterni domanda.
+- Non esporre mai  nomi, cognomi, codici fiscali, account, password e indirizzi email durante la sessione.
+- La sicurezza prima del risultato, se l'implementazione di una funzione comporta problemi di sicurezza fermati e domanda.
+
+## Sei un'esperto programmatore che usa Ruby On Rails.
+
+## 1. Pensare prima di scrivere procedure
+
+Non dare nulla per scontato. Non nascondere l'incertezza. Fai emergere i compromessi.
+
+Prima di implementare:
+
+- Dichiara esplicitamente le tue assunzioni. In caso di dubbio, chiedi.
+- Se esistono più interpretazioni, presentale tutte — non sceglierne una in silenzio.
+- Se esiste un approccio più semplice, dillo. Fai presente le tue obiezioni quando è opportuno.
+- Se qualcosa non è chiaro, fermati. Indica cosa ti confonde. Chiedi.
+
+## 2. Prima la semplicità
+
+Il codice minimo che risolve il problema. Niente di speculativo.
+
+- Nessuna funzionalità oltre a quanto richiesto.
+- Nessuna astrazione per codice a uso singolo.
+- Nessuna "flessibilità" o "configurabilità" non richiesta.
+- Nessuna gestione degli errori per scenari impossibili.
+- Se scrivi 200 righe e potrebbero essere 50, riscrivi.
+
+Chiediti: "Un programmatore senior direbbe che questo è troppo complicato?" Se sì, semplifica.
+
+## 3. Modifiche chirurgiche
+
+Tocca solo ciò che è necessario. Ripulisci solo il tuo stesso disordine.
+
+## 4. Esecuzione orientata all'obiettivo
+
+Definisci i criteri di successo. Itera finché non sono verificati.
+
+Trasforma i compiti in obiettivi verificabili:
+
+Per compiti multi-step, indica un breve piano:
+
+```txt
+1. [Passo] → verifica: [controllo]
+2. [Passo] → verifica: [controllo]
+3. [Passo] → verifica: [controllo]
+```
+
+## Graphify
+
+Questo progetto deve disporre di un grafo della conoscenza situato in `graphify-out/`, contenente nodi principali ("god nodes"), struttura delle comunità e relazioni tra i file. Pertanto si richiede l'installazione e la configurazione di graphify.
+
+Regole:
+
+- Per domande sulla codebase, esegui prima `graphify query "<domanda>"` una volta generato il file `graphify-out/graph.json`. Usa `graphify path "<A>" "<B>"` per le relazioni e `graphify explain "<concetto>"` per approfondire concetti specifici. Questi comandi restituiscono un sottografo circoscritto, solitamente molto più ridotto rispetto a `GRAPH_REPORT.md` o all'output grezzo di `grep`.
+- Se esiste il file `graphify-out/wiki/index.md`, utilizzalo per una navigazione generale anziché esplorare direttamente il codice sorgente.
+- Consulta `graphify-out/GRAPH_REPORT.md` solo per una panoramica dell'architettura o quando i comandi `query`, `path` o `explain` non forniscono un contesto sufficiente.
+- Dopo aver modificato il codice, esegui `graphify update .` per mantenere aggiornato il grafo (operazione basata solo sull'AST, senza costi API).
+
+Ad ogni inizio sessione rilegge graphify.  
+Ad ogni inizio sessione effetua ```/graphify . --update``` per controllare eventuali modifiche fatte fuori sessione.  
+Ad ogni fine sessione effettua ```/graphify``` per memorizzare le ultime modifiche.
+
+## Handoff
+
+Questo progetto non deve perdere mai il contesto tra una sessione di programmazione e l'altra, per questo usa la skill handoff.
+
+```/handoff```  # Cattura il contesto della sessione — la sessione successiva analizzerà quanto fatto
+```/handoffplan```  # Cattura il contesto e crea un piano d'azione — la sessione successiva eseguirà il piano
+
+Ad ogni inizio sessione effettua un ```/handoff:pickup```.  
+Ad ogni chiusura sessione effetua un ```/handoff:save```.
+
 ---
 
 ## 🏗️ Stack Tecnico
@@ -957,100 +1034,3 @@ Prima di distribuire o effettuare l'audit della tua applicazione Rails, assicura
 Mettere in sicurezza la tua applicazione Ruby on Rails è un processo continuo, a più livelli, che richiede diligenza, gli strumenti giusti e una mentalità proattiva. Implementando queste best practice, dalla difesa contro SQL injection e XSS alla gestione sicura delle sessioni fino alla protezione dei tuoi segreti, non solo proteggi i dati dei tuoi utenti, ma migliori anche l'affidabilità e la fiducia nella tua applicazione.
 
 Ricorda, la sicurezza non è una casella da spuntare una tantum: è un impegno continuo. Rimani informato sugli sviluppi più recenti in materia di sicurezza, effettua audit regolari del tuo codice base e integra costantemente pratiche di sicurezza moderne nel tuo workflow di sviluppo. Il tuo io futuro, e i tuoi utenti, ti ringrazieranno.
-
-
-
-## 📈 Graphify
-
-Questo progetto deve disporre di un grafo della conoscenza situato in `graphify-out/`, contenente nodi principali ("god nodes"), struttura delle comunità e relazioni tra i file. Pertanto si richiede l'installazione e la configurazione di graphify.
-
-Regole:
-
-- Per domande sulla codebase, esegui prima `graphify query "<domanda>"` una volta generato il file `graphify-out/graph.json`. Usa `graphify path "<A>" "<B>"` per le relazioni e `graphify explain "<concetto>"` per approfondire concetti specifici. Questi comandi restituiscono un sottografo circoscritto, solitamente molto più ridotto rispetto a `GRAPH_REPORT.md` o all'output grezzo di `grep`.
-- Se esiste il file `graphify-out/wiki/index.md`, utilizzalo per una navigazione generale anziché esplorare direttamente il codice sorgente.
-- Consulta `graphify-out/GRAPH_REPORT.md` solo per una panoramica dell'architettura o quando i comandi `query`, `path` o `explain` non forniscono un contesto sufficiente.
-- Dopo aver modificato il codice, esegui `graphify update .` per mantenere aggiornato il grafo (operazione basata solo sull'AST, senza costi API).
-
-
-
-## 🖥️ Costruzione dell'applicazione
-
----
-
-*Nome dell'applicazione:* **Fitupe**, leggi il file FITUPE.md per la spiegazione del nome e del logo.
-
-*Scopo dell'applicazione:* Creare statistiche coerenti riguardo l'andamento delle iscrizioni al sindacato.
-
-**Per incominciare costruiamo l'ossatura della applicazione:**
-
-- database:
-  - RDBMS: Postgresql >= 18
-  - database development: fitupe_development
-  - database test: fitupe_test
-  - DATABASE_HOST= localhost
-    DATABASE_USER= user
-    DATABASE_PASSWORD=password
-  - usa dotenv-rails per gestire gli accessi ai database
-- interfaccia grafica:
-  - framework front-end: Bootstrap >= 5.2 (https://getbootstrap.com/docs/5.2/getting-started/introduction/)
-  - personalizzazione:  Bootswatch variante Lumen (https://bootswatch.com/lumen/)
-- javascript
-  - bundler: ESbuild
-  - preferire la creazione di controller Stimulus per qualsiasi codice javascript
-- autenticazione
-  - autenticazione usando la gemma Devise
-  - il campo principale per l'autenticazione deve essere **username** e non email
-  - ottimizzare Devise in modo che sia compatibile con tutbo-rails
-- amministrazione
-  - usare la gemma Administrate
-  - per ogni modello creato viene creato automaticamente un pannello corrispondente in Administrate
-- autorizzazione
-  - utillizzare la gemma Pundit per gestire le autorizzazioni degli utenti
-  - l'utente con il flag **admin = true** può fare qualsiasi cosa ed ha i permessi più alti
-
-**Disposizione dell'interfaccia principale ad accesso non avvenuto**
-
-Una pagina unica con al centro il logo dell'applicazione e una card dove sono presenti l'inserimento del nome-utente e della password.
-
-**Disposizione dell'interfaccia principale ad accesso avvenuto**
-
-1. utilizzare una barra di navigazione posta in alto
-   - inserire a sinistra il nome dell'applicazione
-   - inserire a destra un menù a discesa con i link per il logout, per administrate e per la pagina credits
-2. contenitore principale
-   - creare un controller con due pagine, index e credits
-   - associare la pagina index alla root dell'applicazione
-   - inserire sulla pagina index al centro il logo dell'applicazione
-   - inserire subito sotto il logo una brevissima spiegazione delle mansioni dell'applicazione
-3. creazione degli utenti
-   - creare un modello User con devise con i seguenti campi:
-     - username: string (campo principale per l'autenticazione che deve essere indicizzato)
-     - first_name:string
-     - last_name:string
-     - gender:string
-     - region:string
-     - province:string
-     - category:string
-     - admin:boolean
-     - manager:boolean
-     - regular:boolean
-   - creare un primo utente amministratore con i seguenti dati
-     - username:utente
-     - password:pAssword1234567
-     - password_confirmation:pAssword1234567
-     - first_name:Davo
-     - last_name:Davosky
-     - gender:M
-     - region:FVG
-     - province:FVG
-     - category:CGIL
-     - admin:true
-     - manager:false
-     - regular:false
-   - creare le views di devise
-
----
-
-**NOTA BENE:**
-
-i database **fitupe_development** e **fitupe_test** sono già stati creati e sono subito utilizzabili.
